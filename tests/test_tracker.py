@@ -2,7 +2,10 @@ import unittest
 from datetime import datetime, timedelta, timezone
 from unittest import mock
 
-from tracker import config, creeks, enso, main, nws, power, state, traffic
+import json
+import tempfile
+
+from tracker import config, creeks, dashboard, enso, main, news, nws, power, state, traffic
 from tracker.models import Alert
 
 PT = config.TIMEZONE
@@ -139,6 +142,40 @@ class DeliveryTests(unittest.TestCase):
         self.assertIn("El Niño Advisory", body)
         self.assertIn("Overnight alerts", body)
         self.assertEqual(run.data["held"], [])
+
+
+RSS = b"""<?xml version="1.0"?><rss><channel>
+<item><title>Flood warning issued for Llagas Creek</title><link>https://example.com/a</link>
+<pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate></item>
+<item><title>City council approves budget</title><link>https://example.com/b</link>
+<pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate></item>
+<item><title>Storm knocks out power in Morgan Hill</title><link>https://example.com/c</link>
+<pubDate>Mon, 30 Nov 2026 15:00:00 GMT</pubDate></item>
+</channel></rss>"""
+
+
+class NewsTests(unittest.TestCase):
+    def test_keyword_and_age_filter(self):
+        now = datetime(2026, 12, 3, 20, tzinfo=timezone.utc)
+        items = news.parse_feed(RSS, "Test") + news.parse_feed(RSS, "Other")
+        alerts = news.parse_alerts(items, now)
+        self.assertEqual(len(alerts), 1)  # old story and duplicate dropped
+        self.assertIn("Llagas", alerts[0].title)
+        self.assertEqual(alerts[0].click, "https://example.com/a")
+
+
+class DashboardTests(unittest.TestCase):
+    def test_writes_json(self):
+        run = main.Run(datetime(2026, 12, 3, 9, tzinfo=PT), state.load("/nonexistent"), dry_run=True)
+        run.alerts = [Alert("nws:1", "Flood Warning", "m", urgent=True)]
+        run.info = {"rain": {24: 1.0, 72: 2.0}, "forecast": [{"name": "Tonight", "shortForecast": "Rain",
+                    "temperature": 50, "temperatureUnit": "F"}]}
+        with tempfile.TemporaryDirectory() as tmp:
+            path = f"{tmp}/data.json"
+            dashboard.write(run, path)
+            data = json.load(open(path))
+        self.assertEqual(data["current"][0]["kind"], "nws")
+        self.assertEqual(data["forecast"][0]["short"], "Rain")
 
 
 if __name__ == "__main__":

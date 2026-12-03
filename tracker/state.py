@@ -18,6 +18,7 @@ def load(path=STATE_FILE):
     data.setdefault("failures", {})
     data.setdefault("last_digest", "")
     data.setdefault("status", {})
+    data.setdefault("history", [])
     return data
 
 
@@ -40,3 +41,11 @@ def is_new(data, alert):
 
 def mark_sent(data, alert, now):
     data["sent"][alert.key] = now.astimezone(timezone.utc).isoformat()
+
+
+def add_history(data, alert, now, keep=50):
+    data["history"].insert(0, {
+        "time": now.isoformat(), "title": alert.title,
+        "message": alert.message, "urgent": alert.urgent, "link": alert.click,
+    })
+    del data["history"][keep:]

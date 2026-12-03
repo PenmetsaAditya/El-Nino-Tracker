@@ -12,7 +12,7 @@ import sys
 import traceback
 from datetime import datetime
 
-from . import config, creeks, enso, notify, nws, power, state, traffic
+from . import config, creeks, dashboard, enso, news, notify, nws, power, state, traffic
 
 
 def in_quiet_hours(now):
@@ -95,6 +95,16 @@ def collect(run):
         run.alerts += creeks.parse_alerts(readings, today)
         run.info["creeks"] = creeks.summary_lines(readings)
 
+    feed = run.source("Local news", news.fetch_items)
+    if feed is not None:
+        items, errors = feed
+        if errors:
+            run.data["status"]["Local news"]["feed_errors"] = errors
+        news_alerts = news.parse_alerts(items)
+        run.alerts += news_alerts
+        run.info["news"] = [{"title": i["title"], "link": i["link"], "source": i["source"]}
+                            for i in news.relevant(items)[:8]]
+
 
 def deliver(run):
     quiet = in_quiet_hours(run.now)
@@ -107,6 +117,7 @@ def deliver(run):
         else:
             run.send(alert.title, alert.message, alert.urgent, alert.tags, alert.click)
         state.mark_sent(run.data, alert, run.now)
+        state.add_history(run.data, alert, run.now)
 
 
 def build_digest(run, enso_status):
@@ -134,6 +145,10 @@ def build_digest(run, enso_status):
         lines.append(f"Power outages within {config.POWER_RADIUS_MILES} mi: {run.info['power']}")
     if run.info.get("creeks"):
         lines.append("Creeks: " + "; ".join(run.info["creeks"]))
+    if run.info.get("news"):
+        lines.append("")
+        lines.append("Local news:")
+        lines += [f"- {n['title']}" for n in run.info["news"][:3]]
     held = run.data["held"]
     if held:
         lines.append("")
@@ -152,6 +167,9 @@ def maybe_digest(run, force=False):
     if not (force or due):
         return
     enso_status = run.source("NOAA El Niño status", enso.fetch_status)
+    if enso_status:
+        run.data["enso"] = enso_status
+        run.info["enso"] = enso_status
     title = f"{config.HOME_NAME} daily outlook, {run.now:%a %b} {run.now.day}"
     run.send(title, build_digest(run, enso_status), tags=["sunrise"])
     run.data["held"] = []
@@ -177,8 +195,11 @@ def main(argv=None):
     deliver(run)
     maybe_digest(run, force=args.digest)
 
+    if run.info.get("enso") is None and data.get("enso"):
+        run.info["enso"] = data["enso"]
     if not args.dry_run:
         state.save(data)
+        dashboard.write(run)
     return 0
 
 
