@@ -1,6 +1,7 @@
 {
   "failures": {
-    "511 traffic": 1,
+    "511 traffic": 2,
+    "Local news": 0,
     "NWS alerts": 0,
     "NWS forecast": 0,
     "NWS rain totals": 0,
@@ -8,33 +9,38 @@
     "USGS creeks": 0
   },
   "held": [],
+  "history": [],
   "last_digest": "",
   "sent": {},
   "status": {
     "511 traffic": {
-      "checked": "2026-12-03T12:47:15.314743-08:00",
-      "error": "HTTPError: HTTP Error 401: Unauthorized",
+      "checked": "2026-12-03T12:53:56.292892-08:00",
+      "error": "HTTPError: HTTP Error 406: Not Acceptable",
       "ok": false
     },
+    "Local news": {
+      "checked": "2026-12-03T12:53:56.292892-08:00",
+      "ok": true
+    },
     "NWS alerts": {
-      "checked": "2026-12-03T12:47:15.314743-08:00",
+      "checked": "2026-12-03T12:53:56.292892-08:00",
       "ok": true
     },
     "NWS forecast": {
-      "checked": "2026-12-03T12:47:15.314743-08:00",
+      "checked": "2026-12-03T12:53:56.292892-08:00",
       "ok": true
     },
     "NWS rain totals": {
-      "checked": "2026-12-03T12:47:15.314743-08:00",
+      "checked": "2026-12-03T12:53:56.292892-08:00",
       "ok": true
     },
     "Power outages": {
-      "checked": "2026-12-03T12:47:15.314743-08:00",
+      "checked": "2026-12-03T12:53:56.292892-08:00",
       "fields": [],
       "ok": true
     },
     "USGS creeks": {
-      "checked": "2026-12-03T12:47:15.314743-08:00",
+      "checked": "2026-12-03T12:53:56.292892-08:00",
       "ok": true
     }
   }

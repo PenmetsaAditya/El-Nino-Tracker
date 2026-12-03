@@ -1,0 +1,91 @@
+{
+ "updated": "2026-12-03T12:53:56.292892-08:00",
+ "home": "Morgan Hill",
+ "enso": "",
+ "rain": {
+  "24": 0.01,
+  "72": 0.01
+ },
+ "forecast": [
+  {
+   "name": "This Afternoon",
+   "short": "Chance Rain Showers",
+   "temp": 57,
+   "unit": "F",
+   "rainChance": 52
+  },
+  {
+   "name": "Tonight",
+   "short": "Mostly Clear",
+   "temp": 41,
+   "unit": "F",
+   "rainChance": 12
+  },
+  {
+   "name": "Friday",
+   "short": "Sunny",
+   "temp": 58,
+   "unit": "F",
+   "rainChance": 11
+  },
+  {
+   "name": "Friday Night",
+   "short": "Mostly Clear",
+   "temp": 38,
+   "unit": "F",
+   "rainChance": 0
+  },
+  {
+   "name": "Saturday",
+   "short": "Sunny",
+   "temp": 59,
+   "unit": "F",
+   "rainChance": 0
+  },
+  {
+   "name": "Saturday Night",
+   "short": "Partly Cloudy then Patchy Fog",
+   "temp": 39,
+   "unit": "F",
+   "rainChance": 3
+  }
+ ],
+ "current": [],
+ "creeks": [],
+ "news": [],
+ "history": [],
+ "sources": {
+  "511 traffic": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 406: Not Acceptable"
+  },
+  "Local news": {
+   "ok": true,
+   "error": ""
+  },
+  "NWS alerts": {
+   "ok": true,
+   "error": ""
+  },
+  "NWS forecast": {
+   "ok": true,
+   "error": ""
+  },
+  "NWS rain totals": {
+   "ok": true,
+   "error": ""
+  },
+  "Power outages": {
+   "ok": true,
+   "error": ""
+  },
+  "USGS creeks": {
+   "ok": true,
+   "error": ""
+  }
+ },
+ "settings": {
+  "trafficMiles": 8,
+  "powerMiles": 5
+ }
+}
