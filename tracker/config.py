@@ -13,8 +13,8 @@ HOME_LON = -121.6544
 TIMEZONE = ZoneInfo("America/Los_Angeles")
 
 # Secrets come from GitHub Actions secrets.
-NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "")
-API_511_KEY = os.environ.get("API_511_KEY", "")
+NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "").strip()
+API_511_KEY = os.environ.get("API_511_KEY", "").strip()
 NTFY_SERVER = "https://ntfy.sh"
 
 # NWS asks every client to send an identifying User-Agent.
