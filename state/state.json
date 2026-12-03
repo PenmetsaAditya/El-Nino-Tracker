@@ -1,0 +1,41 @@
+{
+  "failures": {
+    "511 traffic": 1,
+    "NWS alerts": 0,
+    "NWS forecast": 0,
+    "NWS rain totals": 0,
+    "Power outages": 0,
+    "USGS creeks": 0
+  },
+  "held": [],
+  "last_digest": "",
+  "sent": {},
+  "status": {
+    "511 traffic": {
+      "checked": "2026-12-03T12:47:15.314743-08:00",
+      "error": "HTTPError: HTTP Error 401: Unauthorized",
+      "ok": false
+    },
+    "NWS alerts": {
+      "checked": "2026-12-03T12:47:15.314743-08:00",
+      "ok": true
+    },
+    "NWS forecast": {
+      "checked": "2026-12-03T12:47:15.314743-08:00",
+      "ok": true
+    },
+    "NWS rain totals": {
+      "checked": "2026-12-03T12:47:15.314743-08:00",
+      "ok": true
+    },
+    "Power outages": {
+      "checked": "2026-12-03T12:47:15.314743-08:00",
+      "fields": [],
+      "ok": true
+    },
+    "USGS creeks": {
+      "checked": "2026-12-03T12:47:15.314743-08:00",
+      "ok": true
+    }
+  }
+}
