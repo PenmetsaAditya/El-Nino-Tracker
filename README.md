@@ -37,7 +37,7 @@ Then go to Actions > El Niño alerts > Run workflow to send a test notification.
 
 Each run writes `docs/data.json`, and `docs/index.html` shows it: active alerts, rain and 3-day forecast, Llagas Creek, local news, recent alerts, and which sources are loading.
 
-To turn it on: Settings > Pages > Build and deployment > Deploy from a branch > `main` and `/docs` > Save. It then lives at https://penmetsaaditya.github.io/el-nino-tracker/
+To turn it on: Settings > Pages > Build and deployment > Deploy from a branch > `main` and `/docs` > Save. It then lives at https://penmetsaaditya.github.io/El-Nino-Tracker/
 
 ## Tuning
 
