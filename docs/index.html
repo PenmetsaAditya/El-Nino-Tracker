@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morgan Hill El Niño Tracker</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #ffffff; --ink: #1b1f24; --quiet: #5b6470; --line: #e2e5ea;
+    --accent: #1f6feb; --urgent: #c62828; --urgent-bg: #fdecea; --ok: #2e7d32; --warn: #b26a00;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1216; --card: #171b21; --ink: #e8ebef; --quiet: #9aa4b1; --line: #2a3039;
+      --accent: #58a6ff; --urgent: #ff6b6b; --urgent-bg: #3a1d1d; --ok: #66bb6a; --warn: #ffb74d;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 20px 16px 48px; }
+  h1 { font-size: 22px; margin: 0; }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--quiet); margin: 28px 0 10px; }
+  .sub { color: var(--quiet); font-size: 13px; margin-top: 2px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+  .stack > * + * { margin-top: 10px; }
+  .enso { border-left: 4px solid var(--accent); }
+  .alert.urgent { border-color: var(--urgent); background: var(--urgent-bg); }
+  .alert h3 { margin: 0 0 4px; font-size: 15px; }
+  .alert p { margin: 0; white-space: pre-line; color: var(--quiet); font-size: 14px; }
+  .pill { display: inline-block; font-size: 11px; font-weight: 600; padding: 1px 8px; border-radius: 99px;
+          background: var(--line); color: var(--quiet); margin-right: 6px; vertical-align: 2px; }
+  .urgent .pill { background: var(--urgent); color: #fff; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 10px; }
+  .day b { display: block; font-size: 13px; }
+  .day .t { font-size: 20px; font-weight: 600; }
+  .day small { color: var(--quiet); display: block; }
+  .rain { display: flex; gap: 24px; flex-wrap: wrap; }
+  .rain div b { font-size: 22px; display: block; }
+  .rain div span { color: var(--quiet); font-size: 13px; }
+  ul.plain { list-style: none; margin: 0; padding: 0; }
+  ul.plain li { padding: 8px 0; border-top: 1px solid var(--line); }
+  ul.plain li:first-child { border-top: 0; padding-top: 0; }
+  a { color: var(--accent); text-decoration: none; }
+  .time { color: var(--quiet); font-size: 12px; }
+  .src { display: flex; flex-wrap: wrap; gap: 8px; }
+  .src span { font-size: 12px; padding: 3px 10px; border-radius: 99px; border: 1px solid var(--line); }
+  .src .up::before { content: "● "; color: var(--ok); }
+  .src .down::before { content: "● "; color: var(--warn); }
+  .empty { color: var(--quiet); }
+  footer { margin-top: 32px; font-size: 12px; color: var(--quiet); }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="title">Morgan Hill El Niño Tracker</h1>
+  <div class="sub" id="updated">Loading…</div>
+
+  <h2>El Niño status</h2>
+  <div class="card enso" id="enso"></div>
+
+  <h2>Right now</h2>
+  <div class="stack" id="current"></div>
+
+  <h2>Rain and forecast</h2>
+  <div class="card rain" id="rain"></div>
+  <div class="grid" id="forecast" style="margin-top:10px"></div>
+
+  <h2>Llagas Creek</h2>
+  <div class="card" id="creeks"></div>
+
+  <h2>Local news</h2>
+  <div class="card" id="news"></div>
+
+  <h2>Recent alerts</h2>
+  <div class="card" id="history"></div>
+
+  <h2>Data sources</h2>
+  <div class="src" id="sources"></div>
+
+  <footer>Free data from NWS, USGS, 511 SF Bay, Cal OES and NOAA. Not a replacement for
+    <a href="https://morganhill.ca.gov/894/Emergency-Alerting">AlertSCC</a> official alerts.</footer>
+</main>
+<script>
+const el = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const when = iso => new Date(iso).toLocaleString("en-US", {timeZone: "America/Los_Angeles", weekday: "short", hour: "numeric", minute: "2-digit"});
+const link = (href, text) => href && /^https?:\/\//.test(href) ? `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(text)}</a>` : esc(text);
+const KIND = {nws: "Weather", "511": "Traffic", power: "Power", creek: "Creek", rain: "Rain", news: "News"};
+
+function render(d) {
+  el("title").textContent = `${d.home} El Niño Tracker`;
+  el("updated").textContent = `Updated ${when(d.updated)} · checks every 15 minutes`;
+  el("enso").innerHTML = d.enso ? esc(d.enso) : '<span class="empty">Loads with the 7 AM summary.</span>';
+
+  const current = [...d.current].sort((a, b) => b.urgent - a.urgent);
+  el("current").innerHTML = current.length ? current.map(a => `
+    <div class="card alert ${a.urgent ? "urgent" : ""}">
+      <h3><span class="pill">${esc(KIND[a.kind] || a.kind)}</span>${link(a.link, a.title)}</h3>
+      <p>${esc(a.message)}</p>
+    </div>`).join("") : '<div class="card empty">Nothing active near you right now.</div>';
+
+  el("rain").innerHTML = d.rain
+    ? `<div><b>${d.rain["24"]} in</b><span>rain next 24 hours</span></div><div><b>${d.rain["72"]} in</b><span>rain next 3 days</span></div>`
+    : '<span class="empty">Rain forecast not available.</span>';
+  el("forecast").innerHTML = d.forecast.map(p => `
+    <div class="card day"><b>${esc(p.name)}</b><span class="t">${esc(p.temp)}°${esc(p.unit)}</span>
+      <small>${esc(p.short)}${p.rainChance != null ? ` · ${esc(p.rainChance)}% rain` : ""}</small></div>`).join("");
+
+  el("creeks").innerHTML = d.creeks.length ? `<ul class="plain">${d.creeks.map(c => `<li>${esc(c)}</li>`).join("")}</ul>`
+    : '<span class="empty">No creek readings yet.</span>';
+  el("news").innerHTML = d.news.length ? `<ul class="plain">${d.news.map(n => `<li>${link(n.link, n.title)} <span class="time">${esc(n.source)}</span></li>`).join("")}</ul>`
+    : '<span class="empty">No storm-related local news in the last 2 days.</span>';
+  el("history").innerHTML = d.history.length ? `<ul class="plain">${d.history.map(h => `<li>${h.urgent ? '<span class="pill" style="background:var(--urgent);color:#fff">Urgent</span>' : ""}${link(h.link, h.title)}<div class="time">${when(h.time)}</div></li>`).join("")}</ul>`
+    : '<span class="empty">No alerts sent yet.</span>';
+  el("sources").innerHTML = Object.entries(d.sources).map(([name, s]) =>
+    `<span class="${s.ok ? "up" : "down"}" title="${esc(s.error)}">${esc(name)}</span>`).join("");
+}
+
+function load() {
+  fetch("data.json?t=" + Date.now()).then(r => r.json()).then(render)
+    .catch(() => { el("updated").textContent = "No data yet. It appears after the first check runs."; });
+}
+load();
+setInterval(load, 5 * 60 * 1000);
+</script>
+</body>
+</html>

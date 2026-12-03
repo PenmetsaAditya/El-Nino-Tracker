@@ -13,8 +13,8 @@ HOME_LON = -121.6544
 TIMEZONE = ZoneInfo("America/Los_Angeles")
 
 # Secrets come from GitHub Actions secrets.
-NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "")
-API_511_KEY = os.environ.get("API_511_KEY", "")
+NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "").strip()
+API_511_KEY = os.environ.get("API_511_KEY", "").strip()
 NTFY_SERVER = "https://ntfy.sh"
 
 # NWS asks every client to send an identifying User-Agent.
@@ -49,3 +49,20 @@ DIGEST_HOUR = 7
 
 # A data source that fails this many runs in a row triggers one notice.
 SOURCE_FAILURE_NOTICE_AFTER = 8
+
+# Local news feeds. GUESS: the two newspaper feed addresses follow the usual
+# WordPress pattern; state/state.json shows if one fails to load.
+NEWS_FEEDS = {
+    "Morgan Hill Times": "https://morganhilltimes.com/feed/",
+    "Gilroy Dispatch": "https://gilroydispatch.com/feed/",
+    "Google News": (
+        "https://news.google.com/rss/search?q=%22Morgan+Hill%22+"
+        "(flood+OR+storm+OR+outage+OR+closure+OR+evacuation+OR+mudslide)"
+        "&hl=en-US&gl=US&ceid=US:en"
+    ),
+}
+NEWS_KEYWORDS = [
+    "flood", "storm", "el niño", "el nino", "atmospheric river", "outage",
+    "power out", "pg&e", "road closure", "evacuat", "mudslide", "landslide",
+    "creek", "sandbag", "downed tree", "high wind", "wind gust",
+]

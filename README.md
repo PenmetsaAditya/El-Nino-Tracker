@@ -22,6 +22,7 @@ Between 10 PM and 6 AM, only urgent alerts (warnings, major incidents, fast-risi
 | Cal OES power outage map | PG&E outages within 5 miles | none |
 | USGS gauges 11153500, 11153470 | Llagas Creek flow and height | none |
 | NOAA CPC | Monthly El Niño status | none |
+| Morgan Hill Times, Gilroy Dispatch, Google News RSS | Storm-related local headlines | none |
 
 ## Setup
 
@@ -31,6 +32,12 @@ Add two repository secrets (Settings > Secrets and variables > Actions):
 - `API_511_KEY`: your free key from https://511.org/open-data/token
 
 Then go to Actions > El Niño alerts > Run workflow to send a test notification.
+
+## Dashboard
+
+Each run writes `docs/data.json`, and `docs/index.html` shows it: active alerts, rain and 3-day forecast, Llagas Creek, local news, recent alerts, and which sources are loading.
+
+To turn it on: Settings > Pages > Build and deployment > Deploy from a branch > `main` and `/docs` > Save. It then lives at https://penmetsaaditya.github.io/El-Nino-Tracker/
 
 ## Tuning
 
