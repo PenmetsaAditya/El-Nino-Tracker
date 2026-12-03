@@ -15,7 +15,8 @@ def fetch_events():
         "format": "json",
         "status": "ACTIVE",
     })
-    return get_json(f"https://api.511.org/traffic/events?{query}")
+    # 511 answers 406 Not Acceptable to "Accept: application/json".
+    return get_json(f"https://api.511.org/traffic/events?{query}", accept="*/*")
 
 
 def nearby_events(data):

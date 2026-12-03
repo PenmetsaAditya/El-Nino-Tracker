@@ -117,8 +117,15 @@ function render(d) {
     `<span class="${s.ok ? "up" : "down"}" title="${esc(s.error)}">${esc(name)}</span>`).join("");
 }
 
+// Each check commits new data, but commits made by the Actions bot don't
+// republish GitHub Pages. Read the latest data straight from the repo instead,
+// and fall back to the copy published with the page.
+const LIVE = "https://raw.githubusercontent.com/PenmetsaAditya/El-Nino-Tracker/main/docs/data.json";
 function load() {
-  fetch("data.json?t=" + Date.now()).then(r => r.json()).then(render)
+  const bust = "?t=" + Date.now();
+  fetch(LIVE + bust).then(r => { if (!r.ok) throw r; return r.json(); })
+    .catch(() => fetch("data.json" + bust).then(r => r.json()))
+    .then(render)
     .catch(() => { el("updated").textContent = "No data yet. It appears after the first check runs."; });
 }
 load();
