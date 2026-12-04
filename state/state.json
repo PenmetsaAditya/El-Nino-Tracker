@@ -1,23 +1,16 @@
 {
+  "enso": "El Ni\u00f1o Advisory El Ni\u00f1o continues to strengthen, with a strong-to-very strong El Ni\u00f1o likely through January-March 2027 (remaining greater than a 79% chance).",
   "failures": {
-    "511 traffic": 3,
+    "511 traffic": 4,
     "Local news": 0,
+    "NOAA El Ni\u00f1o status": 0,
     "NWS alerts": 0,
     "NWS forecast": 0,
     "NWS rain totals": 0,
     "Power outages": 0,
     "USGS creeks": 0
   },
-  "held": [
-    {
-      "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: BRKN POLE.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
-      "title": "Power outage near you"
-    },
-    {
-      "message": "PG&E outage within 5 miles of Morgan Hill, 138 customers affected, cause: Not Planned.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
-      "title": "Power outage near you"
-    }
-  ],
+  "held": [],
   "history": [
     {
       "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
@@ -34,60 +27,48 @@
       "urgent": false
     }
   ],
-  "last_digest": "",
+  "last_digest": "2026-12-04",
   "sent": {
     "power:421738": "2026-12-04T10:29:48.708910+00:00",
     "power:422007": "2026-12-04T10:29:48.708910+00:00"
   },
   "status": {
     "511 traffic": {
-      "checked": "2026-12-04T02:29:48.708910-08:00",
+      "checked": "2026-12-04T11:23:59.703778-08:00",
       "error": "HTTPError: HTTP Error 406: Not Acceptable",
       "ok": false
     },
     "Local news": {
-      "checked": "2026-12-04T02:29:48.708910-08:00",
+      "checked": "2026-12-04T11:23:59.703778-08:00",
       "feed_errors": [
         "Morgan Hill Times: TimeoutError: The read operation timed out",
         "Gilroy Dispatch: TimeoutError: The read operation timed out"
       ],
       "ok": true
     },
+    "NOAA El Ni\u00f1o status": {
+      "checked": "2026-12-04T11:23:59.703778-08:00",
+      "ok": true
+    },
     "NWS alerts": {
-      "checked": "2026-12-04T02:29:48.708910-08:00",
+      "checked": "2026-12-04T11:23:59.703778-08:00",
       "ok": true
     },
     "NWS forecast": {
-      "checked": "2026-12-04T02:29:48.708910-08:00",
+      "checked": "2026-12-04T11:23:59.703778-08:00",
       "ok": true
     },
     "NWS rain totals": {
-      "checked": "2026-12-04T02:29:48.708910-08:00",
+      "checked": "2026-12-04T11:23:59.703778-08:00",
       "ok": true
     },
     "Power outages": {
-      "checked": "2026-12-04T02:29:48.708910-08:00",
-      "fields": [
-        "Cause",
-        "County",
-        "EstimatedRestoreDate",
-        "GlobalID",
-        "ImpactedCustomers",
-        "IncidentId",
-        "OBJECTID",
-        "OutageStatus",
-        "OutageStatusColor",
-        "OutageType",
-        "OutageTypeColor",
-        "Shape__Area",
-        "Shape__Length",
-        "StartDate",
-        "UtilityCompany"
-      ],
+      "checked": "2026-12-04T11:23:59.703778-08:00",
+      "fields": [],
       "ok": true
     },
     "USGS creeks": {
-      "checked": "2026-12-04T02:29:48.708910-08:00",
+      "checked": "2026-12-04T11:23:59.703778-08:00",
       "ok": true
     }
   }

@@ -1,32 +1,25 @@
 {
- "updated": "2026-12-04T02:29:48.708910-08:00",
+ "updated": "2026-12-04T11:23:59.703778-08:00",
  "home": "Morgan Hill",
- "enso": "",
+ "enso": "El Ni\u00f1o Advisory El Ni\u00f1o continues to strengthen, with a strong-to-very strong El Ni\u00f1o likely through January-March 2027 (remaining greater than a 79% chance).",
  "rain": {
   "24": 0.0,
   "72": 0.0
  },
  "forecast": [
   {
-   "name": "Overnight",
-   "short": "Mostly Clear",
-   "temp": 41,
-   "unit": "F",
-   "rainChance": 5
-  },
-  {
-   "name": "Friday",
+   "name": "Today",
    "short": "Sunny",
    "temp": 58,
    "unit": "F",
-   "rainChance": 7
+   "rainChance": 4
   },
   {
-   "name": "Friday Night",
+   "name": "Tonight",
    "short": "Clear",
    "temp": 38,
    "unit": "F",
-   "rainChance": 1
+   "rainChance": 0
   },
   {
    "name": "Saturday",
@@ -37,51 +30,43 @@
   },
   {
    "name": "Saturday Night",
-   "short": "Mostly Cloudy then Areas Of Fog",
-   "temp": 40,
+   "short": "Mostly Cloudy then Patchy Fog",
+   "temp": 39,
    "unit": "F",
-   "rainChance": 7
+   "rainChance": 3
   },
   {
    "name": "Sunday",
-   "short": "Areas Of Fog then Mostly Sunny",
+   "short": "Patchy Fog then Mostly Sunny",
    "temp": 58,
    "unit": "F",
-   "rainChance": 11
-  }
- ],
- "current": [
-  {
-   "title": "Power outage near you",
-   "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: BRKN POLE.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
-   "urgent": false,
-   "kind": "power",
-   "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/"
+   "rainChance": 6
   },
   {
-   "title": "Power outage near you",
-   "message": "PG&E outage within 5 miles of Morgan Hill, 138 customers affected, cause: Not Planned.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
-   "urgent": false,
-   "kind": "power",
-   "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/"
+   "name": "Sunday Night",
+   "short": "Mostly Clear then Patchy Frost",
+   "temp": 37,
+   "unit": "F",
+   "rainChance": 6
   }
  ],
+ "current": [],
  "creeks": [],
  "news": [],
  "history": [
   {
+   "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
+   "message": "PG&E outage within 5 miles of Morgan Hill, 138 customers affected, cause: Not Planned.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
    "time": "2026-12-04T02:29:48.708910-08:00",
    "title": "Power outage near you",
-   "message": "PG&E outage within 5 miles of Morgan Hill, 138 customers affected, cause: Not Planned.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
-   "urgent": false,
-   "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/"
+   "urgent": false
   },
   {
+   "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
+   "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: BRKN POLE.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
    "time": "2026-12-04T02:29:48.708910-08:00",
    "title": "Power outage near you",
-   "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: BRKN POLE.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
-   "urgent": false,
-   "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/"
+   "urgent": false
   }
  ],
  "sources": {
@@ -90,6 +75,10 @@
    "error": "HTTPError: HTTP Error 406: Not Acceptable"
   },
   "Local news": {
+   "ok": true,
+   "error": ""
+  },
+  "NOAA El Ni\u00f1o status": {
    "ok": true,
    "error": ""
   },
