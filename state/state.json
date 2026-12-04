@@ -1,6 +1,6 @@
 {
   "failures": {
-    "511 traffic": 2,
+    "511 traffic": 3,
     "Local news": 0,
     "NWS alerts": 0,
     "NWS forecast": 0,
@@ -8,39 +8,86 @@
     "Power outages": 0,
     "USGS creeks": 0
   },
-  "held": [],
-  "history": [],
+  "held": [
+    {
+      "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: BRKN POLE.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
+      "title": "Power outage near you"
+    },
+    {
+      "message": "PG&E outage within 5 miles of Morgan Hill, 138 customers affected, cause: Not Planned.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
+      "title": "Power outage near you"
+    }
+  ],
+  "history": [
+    {
+      "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
+      "message": "PG&E outage within 5 miles of Morgan Hill, 138 customers affected, cause: Not Planned.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
+      "time": "2026-12-04T02:29:48.708910-08:00",
+      "title": "Power outage near you",
+      "urgent": false
+    },
+    {
+      "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
+      "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: BRKN POLE.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
+      "time": "2026-12-04T02:29:48.708910-08:00",
+      "title": "Power outage near you",
+      "urgent": false
+    }
+  ],
   "last_digest": "",
-  "sent": {},
+  "sent": {
+    "power:421738": "2026-12-04T10:29:48.708910+00:00",
+    "power:422007": "2026-12-04T10:29:48.708910+00:00"
+  },
   "status": {
     "511 traffic": {
-      "checked": "2026-12-03T12:53:56.292892-08:00",
+      "checked": "2026-12-04T02:29:48.708910-08:00",
       "error": "HTTPError: HTTP Error 406: Not Acceptable",
       "ok": false
     },
     "Local news": {
-      "checked": "2026-12-03T12:53:56.292892-08:00",
+      "checked": "2026-12-04T02:29:48.708910-08:00",
+      "feed_errors": [
+        "Morgan Hill Times: TimeoutError: The read operation timed out",
+        "Gilroy Dispatch: TimeoutError: The read operation timed out"
+      ],
       "ok": true
     },
     "NWS alerts": {
-      "checked": "2026-12-03T12:53:56.292892-08:00",
+      "checked": "2026-12-04T02:29:48.708910-08:00",
       "ok": true
     },
     "NWS forecast": {
-      "checked": "2026-12-03T12:53:56.292892-08:00",
+      "checked": "2026-12-04T02:29:48.708910-08:00",
       "ok": true
     },
     "NWS rain totals": {
-      "checked": "2026-12-03T12:53:56.292892-08:00",
+      "checked": "2026-12-04T02:29:48.708910-08:00",
       "ok": true
     },
     "Power outages": {
-      "checked": "2026-12-03T12:53:56.292892-08:00",
-      "fields": [],
+      "checked": "2026-12-04T02:29:48.708910-08:00",
+      "fields": [
+        "Cause",
+        "County",
+        "EstimatedRestoreDate",
+        "GlobalID",
+        "ImpactedCustomers",
+        "IncidentId",
+        "OBJECTID",
+        "OutageStatus",
+        "OutageStatusColor",
+        "OutageType",
+        "OutageTypeColor",
+        "Shape__Area",
+        "Shape__Length",
+        "StartDate",
+        "UtilityCompany"
+      ],
       "ok": true
     },
     "USGS creeks": {
-      "checked": "2026-12-03T12:53:56.292892-08:00",
+      "checked": "2026-12-04T02:29:48.708910-08:00",
       "ok": true
     }
   }
