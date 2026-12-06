@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:21:40.007776-08:00",
+ "updated": "2026-12-06T15:31:35.209768-08:00",
  "home": "Morgan Hill",
  "enso": "El Ni\u00f1o Advisory El Ni\u00f1o continues to strengthen, with a strong-to-very strong El Ni\u00f1o likely through January-March 2027 (remaining greater than a 79% chance).",
  "rain": {
@@ -8,44 +8,44 @@
  },
  "forecast": [
   {
-   "name": "Today",
-   "short": "Sunny",
+   "name": "This Afternoon",
+   "short": "Mostly Sunny",
    "temp": 60,
-   "unit": "F",
-   "rainChance": 8
-  },
-  {
-   "name": "Tonight",
-   "short": "Mostly Clear",
-   "temp": 37,
    "unit": "F",
    "rainChance": 1
   },
   {
+   "name": "Tonight",
+   "short": "Mostly Clear",
+   "temp": 38,
+   "unit": "F",
+   "rainChance": 0
+  },
+  {
    "name": "Monday",
    "short": "Sunny",
-   "temp": 60,
+   "temp": 59,
    "unit": "F",
    "rainChance": 0
   },
   {
    "name": "Monday Night",
    "short": "Clear",
-   "temp": 38,
+   "temp": 39,
    "unit": "F",
    "rainChance": 0
   },
   {
    "name": "Tuesday",
-   "short": "Patchy Frost then Sunny",
-   "temp": 63,
+   "short": "Sunny",
+   "temp": 62,
    "unit": "F",
    "rainChance": 0
   },
   {
    "name": "Tuesday Night",
    "short": "Mostly Clear",
-   "temp": 40,
+   "temp": 41,
    "unit": "F",
    "rainChance": 0
   }
