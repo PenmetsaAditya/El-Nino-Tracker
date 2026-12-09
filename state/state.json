@@ -1,7 +1,7 @@
 {
   "enso": "El Ni\u00f1o Advisory El Ni\u00f1o continues to strengthen, with a strong-to-very strong El Ni\u00f1o likely through January-March 2027 (remaining greater than a 79% chance).",
   "failures": {
-    "511 traffic": 16,
+    "511 traffic": 17,
     "Local news": 0,
     "NOAA El Ni\u00f1o status": 0,
     "NWS alerts": 0,
@@ -41,7 +41,7 @@
       "urgent": false
     }
   ],
-  "last_digest": "2026-12-08",
+  "last_digest": "2026-12-09",
   "sent": {
     "nws:urn:oid:2.49.0.1.840.0.ea6ac9e57feb11bc2d33484c30d5ca0b2143fca2.001.1": "2026-12-08T05:17:38.894750+00:00",
     "power:421738": "2026-12-04T10:29:48.708910+00:00",
@@ -50,12 +50,12 @@
   },
   "status": {
     "511 traffic": {
-      "checked": "2026-12-08T18:25:26.787382-08:00",
+      "checked": "2026-12-09T07:14:33.376854-08:00",
       "error": "HTTPError: HTTP Error 406: Not Acceptable",
       "ok": false
     },
     "Local news": {
-      "checked": "2026-12-08T18:25:26.787382-08:00",
+      "checked": "2026-12-09T07:14:33.376854-08:00",
       "feed_errors": [
         "Morgan Hill Times: TimeoutError: The read operation timed out",
         "Gilroy Dispatch: TimeoutError: The read operation timed out"
@@ -63,28 +63,28 @@
       "ok": true
     },
     "NOAA El Ni\u00f1o status": {
-      "checked": "2026-12-08T08:59:10.835921-08:00",
+      "checked": "2026-12-09T07:14:33.376854-08:00",
       "ok": true
     },
     "NWS alerts": {
-      "checked": "2026-12-08T18:25:26.787382-08:00",
+      "checked": "2026-12-09T07:14:33.376854-08:00",
       "ok": true
     },
     "NWS forecast": {
-      "checked": "2026-12-08T18:25:26.787382-08:00",
+      "checked": "2026-12-09T07:14:33.376854-08:00",
       "ok": true
     },
     "NWS rain totals": {
-      "checked": "2026-12-08T18:25:26.787382-08:00",
+      "checked": "2026-12-09T07:14:33.376854-08:00",
       "ok": true
     },
     "Power outages": {
-      "checked": "2026-12-08T18:25:26.787382-08:00",
+      "checked": "2026-12-09T07:14:33.376854-08:00",
       "fields": [],
       "ok": true
     },
     "USGS creeks": {
-      "checked": "2026-12-08T18:25:26.787382-08:00",
+      "checked": "2026-12-09T07:14:33.376854-08:00",
       "ok": true
     }
   }
