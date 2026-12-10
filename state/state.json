@@ -1,7 +1,7 @@
 {
   "enso": "El Ni\u00f1o Advisory El Ni\u00f1o continues to strengthen, with a strong-to-very strong El Ni\u00f1o likely through January-March 2027 (remaining greater than a 79% chance).",
   "failures": {
-    "511 traffic": 18,
+    "511 traffic": 19,
     "Local news": 0,
     "NOAA El Ni\u00f1o status": 0,
     "NWS alerts": 0,
@@ -50,12 +50,12 @@
   },
   "status": {
     "511 traffic": {
-      "checked": "2026-12-09T21:45:17.393531-08:00",
+      "checked": "2026-12-10T13:51:56.852553-08:00",
       "error": "HTTPError: HTTP Error 406: Not Acceptable",
       "ok": false
     },
     "Local news": {
-      "checked": "2026-12-09T21:45:17.393531-08:00",
+      "checked": "2026-12-10T13:51:56.852553-08:00",
       "feed_errors": [
         "Morgan Hill Times: TimeoutError: The read operation timed out",
         "Gilroy Dispatch: TimeoutError: The read operation timed out"
@@ -67,24 +67,24 @@
       "ok": true
     },
     "NWS alerts": {
-      "checked": "2026-12-09T21:45:17.393531-08:00",
+      "checked": "2026-12-10T13:51:56.852553-08:00",
       "ok": true
     },
     "NWS forecast": {
-      "checked": "2026-12-09T21:45:17.393531-08:00",
+      "checked": "2026-12-10T13:51:56.852553-08:00",
       "ok": true
     },
     "NWS rain totals": {
-      "checked": "2026-12-09T21:45:17.393531-08:00",
+      "checked": "2026-12-10T13:51:56.852553-08:00",
       "ok": true
     },
     "Power outages": {
-      "checked": "2026-12-09T21:45:17.393531-08:00",
+      "checked": "2026-12-10T13:51:56.852553-08:00",
       "fields": [],
       "ok": true
     },
     "USGS creeks": {
-      "checked": "2026-12-09T21:45:17.393531-08:00",
+      "checked": "2026-12-10T13:51:56.852553-08:00",
       "ok": true
     }
   }
