@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:51:56.852553-08:00",
+ "updated": "2026-12-11T03:22:09.036104-08:00",
  "home": "Morgan Hill",
  "enso": "El Ni\u00f1o Advisory El Ni\u00f1o continues to strengthen, with a strong-to-very strong El Ni\u00f1o likely through January-March 2027 (remaining greater than a 79% chance).",
  "rain": {
@@ -8,18 +8,11 @@
  },
  "forecast": [
   {
-   "name": "This Afternoon",
-   "short": "Sunny",
-   "temp": 67,
-   "unit": "F",
-   "rainChance": 0
-  },
-  {
-   "name": "Tonight",
-   "short": "Partly Cloudy",
+   "name": "Overnight",
+   "short": "Mostly Cloudy",
    "temp": 44,
    "unit": "F",
-   "rainChance": 2
+   "rainChance": 0
   },
   {
    "name": "Friday",
@@ -48,12 +41,48 @@
    "temp": 31,
    "unit": "F",
    "rainChance": 0
+  },
+  {
+   "name": "Sunday",
+   "short": "Widespread Frost then Sunny",
+   "temp": 59,
+   "unit": "F",
+   "rainChance": 0
   }
  ],
- "current": [],
+ "current": [
+  {
+   "title": "Cold Weather Advisory",
+   "message": "Cold Weather Advisory issued December 11 at 2:24AM PST until December 12 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and livestock have adequate food, unfrozen water, and warmth. \u2026",
+   "urgent": false,
+   "kind": "nws",
+   "link": ""
+  },
+  {
+   "title": "Cold Weather Advisory",
+   "message": "Cold Weather Advisory issued December 11 at 2:24AM PST until December 13 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and livestock have adequate food, unfrozen water, and warmth. \u2026",
+   "urgent": false,
+   "kind": "nws",
+   "link": ""
+  }
+ ],
  "creeks": [],
  "news": [],
  "history": [
+  {
+   "time": "2026-12-11T03:22:09.036104-08:00",
+   "title": "Cold Weather Advisory",
+   "message": "Cold Weather Advisory issued December 11 at 2:24AM PST until December 13 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and livestock have adequate food, unfrozen water, and warmth. \u2026",
+   "urgent": false,
+   "link": ""
+  },
+  {
+   "time": "2026-12-11T03:22:09.036104-08:00",
+   "title": "Cold Weather Advisory",
+   "message": "Cold Weather Advisory issued December 11 at 2:24AM PST until December 12 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and livestock have adequate food, unfrozen water, and warmth. \u2026",
+   "urgent": false,
+   "link": ""
+  },
   {
    "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
    "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: Not Planned.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
