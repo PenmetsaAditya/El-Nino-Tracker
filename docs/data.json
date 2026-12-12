@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:22:09.036104-08:00",
+ "updated": "2026-12-11T20:24:48.536589-08:00",
  "home": "Morgan Hill",
  "enso": "El Ni\u00f1o Advisory El Ni\u00f1o continues to strengthen, with a strong-to-very strong El Ni\u00f1o likely through January-March 2027 (remaining greater than a 79% chance).",
  "rain": {
@@ -8,37 +8,23 @@
  },
  "forecast": [
   {
-   "name": "Overnight",
-   "short": "Mostly Cloudy",
-   "temp": 44,
-   "unit": "F",
-   "rainChance": 0
-  },
-  {
-   "name": "Friday",
-   "short": "Sunny",
-   "temp": 57,
-   "unit": "F",
-   "rainChance": 0
-  },
-  {
-   "name": "Friday Night",
+   "name": "Tonight",
    "short": "Partly Cloudy then Patchy Frost",
-   "temp": 35,
+   "temp": 34,
    "unit": "F",
-   "rainChance": 0
+   "rainChance": 1
   },
   {
    "name": "Saturday",
    "short": "Patchy Frost then Sunny",
    "temp": 56,
    "unit": "F",
-   "rainChance": 0
+   "rainChance": 1
   },
   {
    "name": "Saturday Night",
    "short": "Widespread Frost",
-   "temp": 31,
+   "temp": 32,
    "unit": "F",
    "rainChance": 0
   },
@@ -48,19 +34,33 @@
    "temp": 59,
    "unit": "F",
    "rainChance": 0
+  },
+  {
+   "name": "Sunday Night",
+   "short": "Mostly Clear then Areas Of Frost",
+   "temp": 35,
+   "unit": "F",
+   "rainChance": 0
+  },
+  {
+   "name": "Monday",
+   "short": "Areas Of Frost then Sunny",
+   "temp": 64,
+   "unit": "F",
+   "rainChance": 0
   }
  ],
  "current": [
   {
    "title": "Cold Weather Advisory",
-   "message": "Cold Weather Advisory issued December 11 at 2:24AM PST until December 12 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and livestock have adequate food, unfrozen water, and warmth. \u2026",
+   "message": "Cold Weather Advisory issued December 11 at 5:03PM PST until December 13 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and livestock have adequate food, unfrozen water, and warmth. \u2026",
    "urgent": false,
    "kind": "nws",
    "link": ""
   },
   {
    "title": "Cold Weather Advisory",
-   "message": "Cold Weather Advisory issued December 11 at 2:24AM PST until December 13 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and livestock have adequate food, unfrozen water, and warmth. \u2026",
+   "message": "Cold Weather Advisory issued December 11 at 5:03PM PST until December 12 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and livestock have adequate food, unfrozen water, and warmth. \u2026",
    "urgent": false,
    "kind": "nws",
    "link": ""
@@ -70,18 +70,32 @@
  "news": [],
  "history": [
   {
-   "time": "2026-12-11T03:22:09.036104-08:00",
+   "time": "2026-12-11T20:24:48.536589-08:00",
    "title": "Cold Weather Advisory",
-   "message": "Cold Weather Advisory issued December 11 at 2:24AM PST until December 13 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and livestock have adequate food, unfrozen water, and warmth. \u2026",
+   "message": "Cold Weather Advisory issued December 11 at 5:03PM PST until December 12 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and livestock have adequate food, unfrozen water, and warmth. \u2026",
    "urgent": false,
    "link": ""
   },
   {
-   "time": "2026-12-11T03:22:09.036104-08:00",
+   "time": "2026-12-11T20:24:48.536589-08:00",
    "title": "Cold Weather Advisory",
-   "message": "Cold Weather Advisory issued December 11 at 2:24AM PST until December 12 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and livestock have adequate food, unfrozen water, and warmth. \u2026",
+   "message": "Cold Weather Advisory issued December 11 at 5:03PM PST until December 13 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and livestock have adequate food, unfrozen water, and warmth. \u2026",
    "urgent": false,
    "link": ""
+  },
+  {
+   "link": "",
+   "message": "Cold Weather Advisory issued December 11 at 2:24AM PST until December 13 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and livestock have adequate food, unfrozen water, and warmth. \u2026",
+   "time": "2026-12-11T03:22:09.036104-08:00",
+   "title": "Cold Weather Advisory",
+   "urgent": false
+  },
+  {
+   "link": "",
+   "message": "Cold Weather Advisory issued December 11 at 2:24AM PST until December 12 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and livestock have adequate food, unfrozen water, and warmth. \u2026",
+   "time": "2026-12-11T03:22:09.036104-08:00",
+   "title": "Cold Weather Advisory",
+   "urgent": false
   },
   {
    "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
