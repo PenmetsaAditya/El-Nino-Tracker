@@ -1,7 +1,7 @@
 {
   "enso": "El Ni\u00f1o Advisory A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
   "failures": {
-    "511 traffic": 22,
+    "511 traffic": 23,
     "Local news": 0,
     "NOAA El Ni\u00f1o status": 0,
     "NWS alerts": 0,
@@ -10,8 +10,31 @@
     "Power outages": 0,
     "USGS creeks": 0
   },
-  "held": [],
+  "held": [
+    {
+      "message": "Cold Weather Advisory issued December 12 at 5:05PM PST until December 13 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and livestock have adequate food, unfrozen water, and warmth. \u2026",
+      "title": "Cold Weather Advisory"
+    },
+    {
+      "message": "Cold Weather Advisory issued December 12 at 5:05PM PST until December 14 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and livestock have adequate food, unfrozen water, and warmth. \u2026",
+      "title": "Cold Weather Advisory"
+    }
+  ],
   "history": [
+    {
+      "link": "",
+      "message": "Cold Weather Advisory issued December 12 at 5:05PM PST until December 14 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and livestock have adequate food, unfrozen water, and warmth. \u2026",
+      "time": "2026-12-13T00:22:58.532374-08:00",
+      "title": "Cold Weather Advisory",
+      "urgent": false
+    },
+    {
+      "link": "",
+      "message": "Cold Weather Advisory issued December 12 at 5:05PM PST until December 13 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and livestock have adequate food, unfrozen water, and warmth. \u2026",
+      "time": "2026-12-13T00:22:58.532374-08:00",
+      "title": "Cold Weather Advisory",
+      "urgent": false
+    },
     {
       "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
       "message": "PG&E outage within 5 miles of Morgan Hill, 10 customers affected, cause: PATROLLING.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
@@ -87,6 +110,8 @@
   "sent": {
     "nws:urn:oid:2.49.0.1.840.0.32d7f62b69c15e7afabd4733ceb07fcd4f7596e5.001.2": "2026-12-12T19:56:06.936056+00:00",
     "nws:urn:oid:2.49.0.1.840.0.32d7f62b69c15e7afabd4733ceb07fcd4f7596e5.001.3": "2026-12-12T19:56:06.936056+00:00",
+    "nws:urn:oid:2.49.0.1.840.0.6b14aa4ac68b3a4987f449846991c4c479f726af.001.1": "2026-12-13T08:22:58.532374+00:00",
+    "nws:urn:oid:2.49.0.1.840.0.6b14aa4ac68b3a4987f449846991c4c479f726af.001.2": "2026-12-13T08:22:58.532374+00:00",
     "nws:urn:oid:2.49.0.1.840.0.c7ac5d8b61be0e3a6116602c62aadaf45668ae42.002.1": "2026-12-11T11:22:09.036104+00:00",
     "nws:urn:oid:2.49.0.1.840.0.c7ac5d8b61be0e3a6116602c62aadaf45668ae42.002.2": "2026-12-11T11:22:09.036104+00:00",
     "nws:urn:oid:2.49.0.1.840.0.d3d5324ebf361d8a8ed1b9c529754a548d7792cf.001.1": "2026-12-12T04:24:48.536589+00:00",
@@ -99,12 +124,12 @@
   },
   "status": {
     "511 traffic": {
-      "checked": "2026-12-12T11:56:06.936056-08:00",
+      "checked": "2026-12-13T00:22:58.532374-08:00",
       "error": "HTTPError: HTTP Error 406: Not Acceptable",
       "ok": false
     },
     "Local news": {
-      "checked": "2026-12-12T11:56:06.936056-08:00",
+      "checked": "2026-12-13T00:22:58.532374-08:00",
       "feed_errors": [
         "Morgan Hill Times: TimeoutError: The read operation timed out",
         "Gilroy Dispatch: TimeoutError: The read operation timed out"
@@ -116,40 +141,24 @@
       "ok": true
     },
     "NWS alerts": {
-      "checked": "2026-12-12T11:56:06.936056-08:00",
+      "checked": "2026-12-13T00:22:58.532374-08:00",
       "ok": true
     },
     "NWS forecast": {
-      "checked": "2026-12-12T11:56:06.936056-08:00",
+      "checked": "2026-12-13T00:22:58.532374-08:00",
       "ok": true
     },
     "NWS rain totals": {
-      "checked": "2026-12-12T11:56:06.936056-08:00",
+      "checked": "2026-12-13T00:22:58.532374-08:00",
       "ok": true
     },
     "Power outages": {
-      "checked": "2026-12-12T11:56:06.936056-08:00",
-      "fields": [
-        "Cause",
-        "County",
-        "EstimatedRestoreDate",
-        "GlobalID",
-        "ImpactedCustomers",
-        "IncidentId",
-        "OBJECTID",
-        "OutageStatus",
-        "OutageStatusColor",
-        "OutageType",
-        "OutageTypeColor",
-        "Shape__Area",
-        "Shape__Length",
-        "StartDate",
-        "UtilityCompany"
-      ],
+      "checked": "2026-12-13T00:22:58.532374-08:00",
+      "fields": [],
       "ok": true
     },
     "USGS creeks": {
-      "checked": "2026-12-12T11:56:06.936056-08:00",
+      "checked": "2026-12-13T00:22:58.532374-08:00",
       "ok": true
     }
   }
