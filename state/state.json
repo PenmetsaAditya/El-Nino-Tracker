@@ -1,7 +1,7 @@
 {
   "enso": "El Ni\u00f1o Advisory A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
   "failures": {
-    "511 traffic": 35,
+    "511 traffic": 36,
     "Local news": 0,
     "NOAA El Ni\u00f1o status": 0,
     "NWS alerts": 0,
@@ -10,8 +10,20 @@
     "Power outages": 0,
     "USGS creeks": 0
   },
-  "held": [],
+  "held": [
+    {
+      "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: PATROLLING.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
+      "title": "Power outage near you"
+    }
+  ],
   "history": [
+    {
+      "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
+      "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: PATROLLING.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
+      "time": "2026-12-18T01:04:55.123553-08:00",
+      "title": "Power outage near you",
+      "urgent": false
+    },
     {
       "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
       "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: PATROLLING.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
@@ -176,23 +188,23 @@
     "nws:urn:oid:2.49.0.1.840.0.d3d5324ebf361d8a8ed1b9c529754a548d7792cf.001.1": "2026-12-12T04:24:48.536589+00:00",
     "nws:urn:oid:2.49.0.1.840.0.d3d5324ebf361d8a8ed1b9c529754a548d7792cf.001.2": "2026-12-12T04:24:48.536589+00:00",
     "nws:urn:oid:2.49.0.1.840.0.d745076d89a3b939827ff51c85787b553ec54270.002.2": "2026-12-13T23:58:30.330350+00:00",
-    "nws:urn:oid:2.49.0.1.840.0.ea6ac9e57feb11bc2d33484c30d5ca0b2143fca2.001.1": "2026-12-08T05:17:38.894750+00:00",
     "power:424793": "2026-12-08T16:59:10.835921+00:00",
     "power:427655": "2026-12-12T19:56:06.936056+00:00",
     "power:428091": "2026-12-13T23:58:30.330350+00:00",
     "power:429078": "2026-12-15T10:55:38.001533+00:00",
     "power:430648": "2026-12-16T22:51:40.716280+00:00",
     "power:431015": "2026-12-17T20:19:43.615442+00:00",
-    "power:431145": "2026-12-17T20:19:43.615442+00:00"
+    "power:431145": "2026-12-17T20:19:43.615442+00:00",
+    "power:431535": "2026-12-18T09:04:55.123553+00:00"
   },
   "status": {
     "511 traffic": {
-      "checked": "2026-12-17T18:46:27.304425-08:00",
+      "checked": "2026-12-18T01:04:55.123553-08:00",
       "error": "HTTPError: HTTP Error 406: Not Acceptable",
       "ok": false
     },
     "Local news": {
-      "checked": "2026-12-17T18:46:27.304425-08:00",
+      "checked": "2026-12-18T01:04:55.123553-08:00",
       "feed_errors": [
         "Morgan Hill Times: TimeoutError: The read operation timed out",
         "Gilroy Dispatch: TimeoutError: The read operation timed out"
@@ -204,24 +216,40 @@
       "ok": true
     },
     "NWS alerts": {
-      "checked": "2026-12-17T18:46:27.304425-08:00",
+      "checked": "2026-12-18T01:04:55.123553-08:00",
       "ok": true
     },
     "NWS forecast": {
-      "checked": "2026-12-17T18:46:27.304425-08:00",
+      "checked": "2026-12-18T01:04:55.123553-08:00",
       "ok": true
     },
     "NWS rain totals": {
-      "checked": "2026-12-17T18:46:27.304425-08:00",
+      "checked": "2026-12-18T01:04:55.123553-08:00",
       "ok": true
     },
     "Power outages": {
-      "checked": "2026-12-17T18:46:27.304425-08:00",
-      "fields": [],
+      "checked": "2026-12-18T01:04:55.123553-08:00",
+      "fields": [
+        "Cause",
+        "County",
+        "EstimatedRestoreDate",
+        "GlobalID",
+        "ImpactedCustomers",
+        "IncidentId",
+        "OBJECTID",
+        "OutageStatus",
+        "OutageStatusColor",
+        "OutageType",
+        "OutageTypeColor",
+        "Shape__Area",
+        "Shape__Length",
+        "StartDate",
+        "UtilityCompany"
+      ],
       "ok": true
     },
     "USGS creeks": {
-      "checked": "2026-12-17T18:46:27.304425-08:00",
+      "checked": "2026-12-18T01:04:55.123553-08:00",
       "ok": true
     }
   }
