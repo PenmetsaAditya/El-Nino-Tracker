@@ -1,28 +1,21 @@
 {
- "updated": "2026-12-18T01:04:55.123553-08:00",
+ "updated": "2026-12-18T07:44:59.994706-08:00",
  "home": "Morgan Hill",
  "enso": "El Ni\u00f1o Advisory A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
  "rain": {
   "24": 0.0,
-  "72": 0.16
+  "72": 0.17
  },
  "forecast": [
   {
-   "name": "Overnight",
-   "short": "Clear",
-   "temp": 41,
-   "unit": "F",
-   "rainChance": 0
-  },
-  {
-   "name": "Friday",
+   "name": "Today",
    "short": "Sunny",
    "temp": 67,
    "unit": "F",
    "rainChance": 0
   },
   {
-   "name": "Friday Night",
+   "name": "Tonight",
    "short": "Partly Cloudy",
    "temp": 40,
    "unit": "F",
@@ -48,12 +41,26 @@
    "temp": 61,
    "unit": "F",
    "rainChance": 86
+  },
+  {
+   "name": "Sunday Night",
+   "short": "Light Rain",
+   "temp": 37,
+   "unit": "F",
+   "rainChance": 86
   }
  ],
  "current": [
   {
    "title": "Power outage near you",
-   "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: PATROLLING.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
+   "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: EMERG REPAIRS.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
+   "urgent": false,
+   "kind": "power",
+   "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/"
+  },
+  {
+   "title": "Power outage near you",
+   "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: Not Planned.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
    "urgent": false,
    "kind": "power",
    "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/"
@@ -63,11 +70,18 @@
  "news": [],
  "history": [
   {
-   "time": "2026-12-18T01:04:55.123553-08:00",
+   "time": "2026-12-18T07:44:59.994706-08:00",
    "title": "Power outage near you",
-   "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: PATROLLING.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
+   "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: Not Planned.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
    "urgent": false,
    "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/"
+  },
+  {
+   "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
+   "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: PATROLLING.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
+   "time": "2026-12-18T01:04:55.123553-08:00",
+   "title": "Power outage near you",
+   "urgent": false
   },
   {
    "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",

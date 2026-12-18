@@ -1,7 +1,7 @@
 {
   "enso": "El Ni\u00f1o Advisory A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
   "failures": {
-    "511 traffic": 36,
+    "511 traffic": 37,
     "Local news": 0,
     "NOAA El Ni\u00f1o status": 0,
     "NWS alerts": 0,
@@ -10,13 +10,15 @@
     "Power outages": 0,
     "USGS creeks": 0
   },
-  "held": [
-    {
-      "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: PATROLLING.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
-      "title": "Power outage near you"
-    }
-  ],
+  "held": [],
   "history": [
+    {
+      "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
+      "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: Not Planned.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
+      "time": "2026-12-18T07:44:59.994706-08:00",
+      "title": "Power outage near you",
+      "urgent": false
+    },
     {
       "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
       "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: PATROLLING.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
@@ -172,7 +174,7 @@
       "urgent": false
     }
   ],
-  "last_digest": "2026-12-17",
+  "last_digest": "2026-12-18",
   "sent": {
     "nws:urn:oid:2.49.0.1.840.0.09573ff8b9d80e6435a4ed8141d7ebf88e6f1280.003.2": "2026-12-17T02:57:52.518918+00:00",
     "nws:urn:oid:2.49.0.1.840.0.266a6c0020d2957b6e68a952df4050496684021e.002.1": "2026-12-16T15:46:46.180396+00:00",
@@ -195,16 +197,17 @@
     "power:430648": "2026-12-16T22:51:40.716280+00:00",
     "power:431015": "2026-12-17T20:19:43.615442+00:00",
     "power:431145": "2026-12-17T20:19:43.615442+00:00",
-    "power:431535": "2026-12-18T09:04:55.123553+00:00"
+    "power:431535": "2026-12-18T15:44:59.994706+00:00",
+    "power:431603": "2026-12-18T15:44:59.994706+00:00"
   },
   "status": {
     "511 traffic": {
-      "checked": "2026-12-18T01:04:55.123553-08:00",
+      "checked": "2026-12-18T07:44:59.994706-08:00",
       "error": "HTTPError: HTTP Error 406: Not Acceptable",
       "ok": false
     },
     "Local news": {
-      "checked": "2026-12-18T01:04:55.123553-08:00",
+      "checked": "2026-12-18T07:44:59.994706-08:00",
       "feed_errors": [
         "Morgan Hill Times: TimeoutError: The read operation timed out",
         "Gilroy Dispatch: TimeoutError: The read operation timed out"
@@ -212,23 +215,23 @@
       "ok": true
     },
     "NOAA El Ni\u00f1o status": {
-      "checked": "2026-12-17T07:56:52.423953-08:00",
+      "checked": "2026-12-18T07:44:59.994706-08:00",
       "ok": true
     },
     "NWS alerts": {
-      "checked": "2026-12-18T01:04:55.123553-08:00",
+      "checked": "2026-12-18T07:44:59.994706-08:00",
       "ok": true
     },
     "NWS forecast": {
-      "checked": "2026-12-18T01:04:55.123553-08:00",
+      "checked": "2026-12-18T07:44:59.994706-08:00",
       "ok": true
     },
     "NWS rain totals": {
-      "checked": "2026-12-18T01:04:55.123553-08:00",
+      "checked": "2026-12-18T07:44:59.994706-08:00",
       "ok": true
     },
     "Power outages": {
-      "checked": "2026-12-18T01:04:55.123553-08:00",
+      "checked": "2026-12-18T07:44:59.994706-08:00",
       "fields": [
         "Cause",
         "County",
@@ -249,7 +252,7 @@
       "ok": true
     },
     "USGS creeks": {
-      "checked": "2026-12-18T01:04:55.123553-08:00",
+      "checked": "2026-12-18T07:44:59.994706-08:00",
       "ok": true
     }
   }
