@@ -1,7 +1,7 @@
 {
   "enso": "El Ni\u00f1o Advisory A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
   "failures": {
-    "511 traffic": 41,
+    "511 traffic": 42,
     "Local news": 0,
     "NOAA El Ni\u00f1o status": 0,
     "NWS alerts": 0,
@@ -12,6 +12,13 @@
   },
   "held": [],
   "history": [
+    {
+      "link": "",
+      "message": "Wind Advisory issued December 19 at 8:38AM PST until December 20 at 10:00PM PST by NWS San Francisco CA\n\nNWS says: Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects.\n\nWhat to do:\n- Charge phones and battery packs now in case the power goes out.\n- Bring in or tie down patio furniture, bins and decorations.\n- Stay clear of downed power lines and call 911 if you see one.",
+      "time": "2026-12-19T10:50:27.021659-08:00",
+      "title": "Wind Advisory",
+      "urgent": false
+    },
     {
       "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
       "message": "PG&E outage within 5 miles of Morgan Hill, 3 customers affected, cause: EMERG REPAIRS.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
@@ -188,7 +195,7 @@
       "urgent": false
     }
   ],
-  "last_digest": "2026-12-18",
+  "last_digest": "2026-12-19",
   "sent": {
     "nws:urn:oid:2.49.0.1.840.0.09573ff8b9d80e6435a4ed8141d7ebf88e6f1280.003.2": "2026-12-17T02:57:52.518918+00:00",
     "nws:urn:oid:2.49.0.1.840.0.266a6c0020d2957b6e68a952df4050496684021e.002.1": "2026-12-16T15:46:46.180396+00:00",
@@ -201,6 +208,7 @@
     "nws:urn:oid:2.49.0.1.840.0.6b14aa4ac68b3a4987f449846991c4c479f726af.001.2": "2026-12-13T08:22:58.532374+00:00",
     "nws:urn:oid:2.49.0.1.840.0.80bf9b4b85771611c69d19f41ee029d0305091ab.004.1": "2026-12-19T14:39:39.715205+00:00",
     "nws:urn:oid:2.49.0.1.840.0.ac581040780ed2a055f0d9d22fc2691f84d97b68.002.1": "2026-12-16T04:55:39.578254+00:00",
+    "nws:urn:oid:2.49.0.1.840.0.b06b0c5fbdfaed77c8a1f696eaec5f43b5c4cf03.003.1": "2026-12-19T18:50:27.021659+00:00",
     "nws:urn:oid:2.49.0.1.840.0.c7ac5d8b61be0e3a6116602c62aadaf45668ae42.002.1": "2026-12-11T11:22:09.036104+00:00",
     "nws:urn:oid:2.49.0.1.840.0.c7ac5d8b61be0e3a6116602c62aadaf45668ae42.002.2": "2026-12-11T11:22:09.036104+00:00",
     "nws:urn:oid:2.49.0.1.840.0.d3d5324ebf361d8a8ed1b9c529754a548d7792cf.001.1": "2026-12-12T04:24:48.536589+00:00",
@@ -218,40 +226,40 @@
   },
   "status": {
     "511 traffic": {
-      "checked": "2026-12-19T06:39:39.715205-08:00",
+      "checked": "2026-12-19T10:50:27.021659-08:00",
       "error": "HTTPError: HTTP Error 406: Not Acceptable",
       "ok": false
     },
     "Local news": {
-      "checked": "2026-12-19T06:39:39.715205-08:00",
+      "checked": "2026-12-19T10:50:27.021659-08:00",
       "feed_errors": [
         "Google News: HTTPError: HTTP Error 503: Service Unavailable"
       ],
       "ok": true
     },
     "NOAA El Ni\u00f1o status": {
-      "checked": "2026-12-18T07:44:59.994706-08:00",
+      "checked": "2026-12-19T10:50:27.021659-08:00",
       "ok": true
     },
     "NWS alerts": {
-      "checked": "2026-12-19T06:39:39.715205-08:00",
+      "checked": "2026-12-19T10:50:27.021659-08:00",
       "ok": true
     },
     "NWS forecast": {
-      "checked": "2026-12-19T06:39:39.715205-08:00",
+      "checked": "2026-12-19T10:50:27.021659-08:00",
       "ok": true
     },
     "NWS rain totals": {
-      "checked": "2026-12-19T06:39:39.715205-08:00",
+      "checked": "2026-12-19T10:50:27.021659-08:00",
       "ok": true
     },
     "Power outages": {
-      "checked": "2026-12-19T06:39:39.715205-08:00",
+      "checked": "2026-12-19T10:50:27.021659-08:00",
       "fields": [],
       "ok": true
     },
     "USGS creeks": {
-      "checked": "2026-12-19T06:39:39.715205-08:00",
+      "checked": "2026-12-19T10:50:27.021659-08:00",
       "ok": true
     }
   }

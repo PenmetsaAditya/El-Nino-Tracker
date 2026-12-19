@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T06:39:39.715205-08:00",
+ "updated": "2026-12-19T10:50:27.021659-08:00",
  "home": "Morgan Hill",
  "enso": "El Ni\u00f1o Advisory A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
  "rain": {
   "24": 0.0,
-  "72": 0.34
+  "72": 0.38
  },
  "forecast": [
   {
@@ -17,43 +17,43 @@
   {
    "name": "Tonight",
    "short": "Mostly Cloudy",
-   "temp": 46,
+   "temp": 45,
    "unit": "F",
-   "rainChance": 1
+   "rainChance": 0
   },
   {
    "name": "Sunday",
-   "short": "Partly Sunny then Light Rain",
+   "short": "Partly Sunny then Light Rain Likely",
    "temp": 60,
    "unit": "F",
-   "rainChance": 98
+   "rainChance": 69
   },
   {
    "name": "Sunday Night",
-   "short": "Light Rain",
-   "temp": 39,
+   "short": "Rain",
+   "temp": 40,
    "unit": "F",
-   "rainChance": 98
+   "rainChance": 100
   },
   {
    "name": "Monday",
-   "short": "Chance Light Rain",
+   "short": "Light Rain Likely",
    "temp": 52,
    "unit": "F",
-   "rainChance": 43
+   "rainChance": 69
   },
   {
    "name": "Monday Night",
-   "short": "Mostly Clear",
+   "short": "Clear",
    "temp": 32,
    "unit": "F",
-   "rainChance": 1
+   "rainChance": 0
   }
  ],
  "current": [
   {
    "title": "Wind Advisory",
-   "message": "Wind Advisory issued December 18 at 7:06PM PST until December 20 at 10:00PM PST by NWS San Francisco CA\n\nNWS says: Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects.\n\nWhat to do:\n- Charge phones and battery packs now in case the power goes out.\n- Bring in or tie down patio furniture, bins and decorations.\n- Stay clear of downed power lines and call 911 if you see one.",
+   "message": "Wind Advisory issued December 19 at 8:38AM PST until December 20 at 10:00PM PST by NWS San Francisco CA\n\nNWS says: Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects.\n\nWhat to do:\n- Charge phones and battery packs now in case the power goes out.\n- Bring in or tie down patio furniture, bins and decorations.\n- Stay clear of downed power lines and call 911 if you see one.",
    "urgent": false,
    "kind": "nws",
    "link": ""
@@ -62,6 +62,13 @@
  "creeks": [],
  "news": [],
  "history": [
+  {
+   "time": "2026-12-19T10:50:27.021659-08:00",
+   "title": "Wind Advisory",
+   "message": "Wind Advisory issued December 19 at 8:38AM PST until December 20 at 10:00PM PST by NWS San Francisco CA\n\nNWS says: Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects.\n\nWhat to do:\n- Charge phones and battery packs now in case the power goes out.\n- Bring in or tie down patio furniture, bins and decorations.\n- Stay clear of downed power lines and call 911 if you see one.",
+   "urgent": false,
+   "link": ""
+  },
   {
    "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
    "message": "PG&E outage within 5 miles of Morgan Hill, 3 customers affected, cause: EMERG REPAIRS.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
@@ -226,13 +233,6 @@
   {
    "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
    "message": "PG&E outage within 5 miles of Morgan Hill, 138 customers affected, cause: Not Planned.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
-   "time": "2026-12-04T02:29:48.708910-08:00",
-   "title": "Power outage near you",
-   "urgent": false
-  },
-  {
-   "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
-   "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: BRKN POLE.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
    "time": "2026-12-04T02:29:48.708910-08:00",
    "title": "Power outage near you",
    "urgent": false
