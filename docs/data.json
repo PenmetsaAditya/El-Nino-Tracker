@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:50:27.021659-08:00",
+ "updated": "2026-12-19T13:50:18.191746-08:00",
  "home": "Morgan Hill",
  "enso": "El Ni\u00f1o Advisory A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
  "rain": {
@@ -8,7 +8,7 @@
  },
  "forecast": [
   {
-   "name": "Today",
+   "name": "This Afternoon",
    "short": "Mostly Sunny",
    "temp": 69,
    "unit": "F",
@@ -26,14 +26,14 @@
    "short": "Partly Sunny then Light Rain Likely",
    "temp": 60,
    "unit": "F",
-   "rainChance": 69
+   "rainChance": 88
   },
   {
    "name": "Sunday Night",
    "short": "Rain",
    "temp": 40,
    "unit": "F",
-   "rainChance": 100
+   "rainChance": 99
   },
   {
    "name": "Monday",
@@ -63,11 +63,11 @@
  "news": [],
  "history": [
   {
+   "link": "",
+   "message": "Wind Advisory issued December 19 at 8:38AM PST until December 20 at 10:00PM PST by NWS San Francisco CA\n\nNWS says: Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects.\n\nWhat to do:\n- Charge phones and battery packs now in case the power goes out.\n- Bring in or tie down patio furniture, bins and decorations.\n- Stay clear of downed power lines and call 911 if you see one.",
    "time": "2026-12-19T10:50:27.021659-08:00",
    "title": "Wind Advisory",
-   "message": "Wind Advisory issued December 19 at 8:38AM PST until December 20 at 10:00PM PST by NWS San Francisco CA\n\nNWS says: Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects.\n\nWhat to do:\n- Charge phones and battery packs now in case the power goes out.\n- Bring in or tie down patio furniture, bins and decorations.\n- Stay clear of downed power lines and call 911 if you see one.",
-   "urgent": false,
-   "link": ""
+   "urgent": false
   },
   {
    "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
