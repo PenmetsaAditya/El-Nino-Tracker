@@ -1,22 +1,15 @@
 {
- "updated": "2026-12-18T18:41:10.888583-08:00",
+ "updated": "2026-12-19T00:37:28.162474-08:00",
  "home": "Morgan Hill",
  "enso": "El Ni\u00f1o Advisory A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
  "rain": {
   "24": 0.0,
-  "72": 0.19
+  "72": 0.34
  },
  "forecast": [
   {
-   "name": "This Afternoon",
-   "short": "Mostly Sunny",
-   "temp": 67,
-   "unit": "F",
-   "rainChance": 0
-  },
-  {
    "name": "Tonight",
-   "short": "Partly Cloudy",
+   "short": "Mostly Clear",
    "temp": 41,
    "unit": "F",
    "rainChance": 0
@@ -33,44 +26,37 @@
    "short": "Mostly Cloudy",
    "temp": 46,
    "unit": "F",
-   "rainChance": 0
+   "rainChance": 1
   },
   {
    "name": "Sunday",
-   "short": "Light Rain",
+   "short": "Partly Sunny then Light Rain",
    "temp": 60,
    "unit": "F",
-   "rainChance": 85
+   "rainChance": 98
   },
   {
    "name": "Sunday Night",
    "short": "Light Rain",
-   "temp": 38,
+   "temp": 39,
    "unit": "F",
-   "rainChance": 85
+   "rainChance": 98
+  },
+  {
+   "name": "Monday",
+   "short": "Chance Light Rain",
+   "temp": 52,
+   "unit": "F",
+   "rainChance": 43
   }
  ],
  "current": [
   {
    "title": "Wind Advisory",
-   "message": "Wind Advisory issued December 18 at 2:05PM PST until December 20 at 10:00PM PST by NWS San Francisco CA\n\nNWS says: Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects.\n\nWhat to do:\n- Charge phones and battery packs now in case the power goes out.\n- Bring in or tie down patio furniture, bins and decorations.\n- Stay clear of downed power lines and call 911 if you see one.",
+   "message": "Wind Advisory issued December 18 at 7:06PM PST until December 20 at 10:00PM PST by NWS San Francisco CA\n\nNWS says: Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects.\n\nWhat to do:\n- Charge phones and battery packs now in case the power goes out.\n- Bring in or tie down patio furniture, bins and decorations.\n- Stay clear of downed power lines and call 911 if you see one.",
    "urgent": false,
    "kind": "nws",
    "link": ""
-  },
-  {
-   "title": "Power outage near you",
-   "message": "PG&E outage within 5 miles of Morgan Hill, 3 customers affected, cause: EMERG REPAIRS.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
-   "urgent": false,
-   "kind": "power",
-   "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/"
-  },
-  {
-   "title": "Power outage near you",
-   "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: EMERG REPAIRS.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
-   "urgent": false,
-   "kind": "power",
-   "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/"
   }
  ],
  "creeks": [],
