@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:37:28.162474-08:00",
+ "updated": "2026-12-19T06:39:39.715205-08:00",
  "home": "Morgan Hill",
  "enso": "El Ni\u00f1o Advisory A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
  "rain": {
@@ -8,21 +8,14 @@
  },
  "forecast": [
   {
-   "name": "Tonight",
-   "short": "Mostly Clear",
-   "temp": 41,
-   "unit": "F",
-   "rainChance": 0
-  },
-  {
-   "name": "Saturday",
+   "name": "Today",
    "short": "Mostly Sunny",
    "temp": 69,
    "unit": "F",
    "rainChance": 0
   },
   {
-   "name": "Saturday Night",
+   "name": "Tonight",
    "short": "Mostly Cloudy",
    "temp": 46,
    "unit": "F",
@@ -48,6 +41,13 @@
    "temp": 52,
    "unit": "F",
    "rainChance": 43
+  },
+  {
+   "name": "Monday Night",
+   "short": "Mostly Clear",
+   "temp": 32,
+   "unit": "F",
+   "rainChance": 1
   }
  ],
  "current": [
