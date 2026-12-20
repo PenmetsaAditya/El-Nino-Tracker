@@ -1,19 +1,12 @@
 {
- "updated": "2026-12-19T16:22:56.627428-08:00",
+ "updated": "2026-12-19T21:28:10.571361-08:00",
  "home": "Morgan Hill",
  "enso": "El Ni\u00f1o Advisory A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
  "rain": {
-  "24": 0.02,
-  "72": 0.38
+  "24": 0.2,
+  "72": 0.29
  },
  "forecast": [
-  {
-   "name": "This Afternoon",
-   "short": "Mostly Sunny",
-   "temp": 69,
-   "unit": "F",
-   "rainChance": 0
-  },
   {
    "name": "Tonight",
    "short": "Mostly Cloudy",
@@ -23,29 +16,36 @@
   },
   {
    "name": "Sunday",
-   "short": "Partly Sunny then Light Rain Likely",
+   "short": "Mostly Cloudy then Light Rain",
    "temp": 60,
    "unit": "F",
-   "rainChance": 88
+   "rainChance": 82
   },
   {
    "name": "Sunday Night",
-   "short": "Rain",
-   "temp": 40,
+   "short": "Light Rain",
+   "temp": 39,
    "unit": "F",
-   "rainChance": 99
+   "rainChance": 100
   },
   {
    "name": "Monday",
-   "short": "Light Rain Likely",
+   "short": "Light Rain then Partly Sunny",
    "temp": 52,
    "unit": "F",
-   "rainChance": 69
+   "rainChance": 79
   },
   {
    "name": "Monday Night",
-   "short": "Clear",
-   "temp": 32,
+   "short": "Mostly Clear",
+   "temp": 31,
+   "unit": "F",
+   "rainChance": 1
+  },
+  {
+   "name": "Tuesday",
+   "short": "Sunny",
+   "temp": 53,
    "unit": "F",
    "rainChance": 0
   }
@@ -53,7 +53,7 @@
  "current": [
   {
    "title": "Wind Advisory",
-   "message": "Wind Advisory issued December 19 at 8:38AM PST until December 20 at 10:00PM PST by NWS San Francisco CA\n\nNWS says: Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects.\n\nWhat to do:\n- Charge phones and battery packs now in case the power goes out.\n- Bring in or tie down patio furniture, bins and decorations.\n- Stay clear of downed power lines and call 911 if you see one.",
+   "message": "Wind Advisory issued December 19 at 5:51PM PST until December 20 at 10:00PM PST by NWS San Francisco CA\n\nNWS says: Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects.\n\nWhat to do:\n- Charge phones and battery packs now in case the power goes out.\n- Bring in or tie down patio furniture, bins and decorations.\n- Stay clear of downed power lines and call 911 if you see one.",
    "urgent": false,
    "kind": "nws",
    "link": ""
