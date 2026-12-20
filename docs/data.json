@@ -1,28 +1,21 @@
 {
- "updated": "2026-12-20T03:02:15.606995-08:00",
+ "updated": "2026-12-20T08:07:23.311380-08:00",
  "home": "Morgan Hill",
  "enso": "El Ni\u00f1o Advisory A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
  "rain": {
-  "24": 0.25,
+  "24": 0.31,
   "72": 0.38
  },
  "forecast": [
   {
-   "name": "Overnight",
-   "short": "Mostly Cloudy",
-   "temp": 45,
-   "unit": "F",
-   "rainChance": 0
-  },
-  {
-   "name": "Sunday",
+   "name": "Today",
    "short": "Mostly Cloudy then Light Rain",
    "temp": 60,
    "unit": "F",
    "rainChance": 85
   },
   {
-   "name": "Sunday Night",
+   "name": "Tonight",
    "short": "Light Rain",
    "temp": 39,
    "unit": "F",
@@ -48,12 +41,19 @@
    "temp": 53,
    "unit": "F",
    "rainChance": 0
+  },
+  {
+   "name": "Tuesday Night",
+   "short": "Clear then Patchy Fog",
+   "temp": 29,
+   "unit": "F",
+   "rainChance": 0
   }
  ],
  "current": [
   {
    "title": "Wind Advisory",
-   "message": "Wind Advisory issued December 19 at 5:51PM PST until December 20 at 10:00PM PST by NWS San Francisco CA\n\nNWS says: Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects.\n\nWhat to do:\n- Charge phones and battery packs now in case the power goes out.\n- Bring in or tie down patio furniture, bins and decorations.\n- Stay clear of downed power lines and call 911 if you see one.",
+   "message": "Wind Advisory issued December 20 at 5:11AM PST until December 20 at 10:00PM PST by NWS San Francisco CA\n\nNWS says: Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects.\n\nWhat to do:\n- Charge phones and battery packs now in case the power goes out.\n- Bring in or tie down patio furniture, bins and decorations.\n- Stay clear of downed power lines and call 911 if you see one.",
    "urgent": false,
    "kind": "nws",
    "link": ""
