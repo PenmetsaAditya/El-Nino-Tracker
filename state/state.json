@@ -1,7 +1,7 @@
 {
   "enso": "El Ni\u00f1o Advisory A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
   "failures": {
-    "511 traffic": 52,
+    "511 traffic": 53,
     "Local news": 0,
     "NOAA El Ni\u00f1o status": 0,
     "NWS alerts": 0,
@@ -220,8 +220,8 @@
     "nws:urn:oid:2.49.0.1.840.0.468484a7eb026317ecf18e7a1183ce32ee719cd3.001.2": "2026-12-21T09:41:06.325165+00:00",
     "nws:urn:oid:2.49.0.1.840.0.4aa3bb72cf164398a6b76f4a3f8a151deb37e539.002.1": "2026-12-17T15:56:52.423953+00:00",
     "nws:urn:oid:2.49.0.1.840.0.4b9d7b88ccd4a55e27697ffafe8592afe6479f2b.002.1": "2026-12-19T02:41:10.888583+00:00",
-    "nws:urn:oid:2.49.0.1.840.0.5bc41a1a14180ea6a59a2af87cbd90730a60c533.002.1": "2026-12-21T19:27:56.444083+00:00",
-    "nws:urn:oid:2.49.0.1.840.0.5bc41a1a14180ea6a59a2af87cbd90730a60c533.002.2": "2026-12-21T19:27:56.444083+00:00",
+    "nws:urn:oid:2.49.0.1.840.0.5bc41a1a14180ea6a59a2af87cbd90730a60c533.002.1": "2026-12-22T01:44:50.218493+00:00",
+    "nws:urn:oid:2.49.0.1.840.0.5bc41a1a14180ea6a59a2af87cbd90730a60c533.002.2": "2026-12-22T01:44:50.218493+00:00",
     "nws:urn:oid:2.49.0.1.840.0.6191cd369c57eec8f7897141be3dfa47257098b5.002.1": "2026-12-14T13:15:19.334346+00:00",
     "nws:urn:oid:2.49.0.1.840.0.6b14aa4ac68b3a4987f449846991c4c479f726af.001.1": "2026-12-13T08:22:58.532374+00:00",
     "nws:urn:oid:2.49.0.1.840.0.6b14aa4ac68b3a4987f449846991c4c479f726af.001.2": "2026-12-13T08:22:58.532374+00:00",
@@ -245,12 +245,12 @@
   },
   "status": {
     "511 traffic": {
-      "checked": "2026-12-21T11:27:56.444083-08:00",
+      "checked": "2026-12-21T17:44:50.218493-08:00",
       "error": "HTTPError: HTTP Error 406: Not Acceptable",
       "ok": false
     },
     "Local news": {
-      "checked": "2026-12-21T11:27:56.444083-08:00",
+      "checked": "2026-12-21T17:44:50.218493-08:00",
       "feed_errors": [
         "Google News: HTTPError: HTTP Error 503: Service Unavailable"
       ],
@@ -261,24 +261,24 @@
       "ok": true
     },
     "NWS alerts": {
-      "checked": "2026-12-21T11:27:56.444083-08:00",
+      "checked": "2026-12-21T17:44:50.218493-08:00",
       "ok": true
     },
     "NWS forecast": {
-      "checked": "2026-12-21T11:27:56.444083-08:00",
+      "checked": "2026-12-21T17:44:50.218493-08:00",
       "ok": true
     },
     "NWS rain totals": {
-      "checked": "2026-12-21T11:27:56.444083-08:00",
+      "checked": "2026-12-21T17:44:50.218493-08:00",
       "ok": true
     },
     "Power outages": {
-      "checked": "2026-12-21T11:27:56.444083-08:00",
+      "checked": "2026-12-21T17:44:50.218493-08:00",
       "fields": [],
       "ok": true
     },
     "USGS creeks": {
-      "checked": "2026-12-21T11:27:56.444083-08:00",
+      "checked": "2026-12-21T17:44:50.218493-08:00",
       "ok": true
     }
   }
