@@ -1,28 +1,21 @@
 {
- "updated": "2026-12-21T23:59:26.191026-08:00",
+ "updated": "2026-12-22T07:43:18.362225-08:00",
  "home": "Morgan Hill",
  "enso": "El Ni\u00f1o Advisory A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
  "rain": {
   "24": 0.0,
-  "72": 0.14
+  "72": 0.54
  },
  "forecast": [
   {
-   "name": "Tonight",
-   "short": "Mostly Clear then Areas Of Frost",
-   "temp": 34,
-   "unit": "F",
-   "rainChance": 1
-  },
-  {
-   "name": "Tuesday",
+   "name": "Today",
    "short": "Areas Of Frost then Sunny",
    "temp": 53,
    "unit": "F",
    "rainChance": 0
   },
   {
-   "name": "Tuesday Night",
+   "name": "Tonight",
    "short": "Mostly Clear then Widespread Frost",
    "temp": 33,
    "unit": "F",
@@ -48,19 +41,26 @@
    "temp": 56,
    "unit": "F",
    "rainChance": 47
+  },
+  {
+   "name": "Thursday Night",
+   "short": "Light Rain",
+   "temp": 42,
+   "unit": "F",
+   "rainChance": 82
   }
  ],
  "current": [
   {
    "title": "Cold Weather Advisory",
-   "message": "Cold Weather Advisory issued December 21 at 6:14PM PST until December 22 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Use caution while traveling outside. Wear appropriate clothing, a hat, and gloves.",
+   "message": "Cold Weather Advisory issued December 22 at 1:20AM PST until December 22 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Cover or tend to sensitive crops, plants, and vegetation. Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and \u2026",
    "urgent": false,
    "kind": "nws",
    "link": ""
   },
   {
    "title": "Cold Weather Advisory",
-   "message": "Cold Weather Advisory issued December 21 at 6:14PM PST until December 23 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Use caution while traveling outside. Wear appropriate clothing, a hat, and gloves.",
+   "message": "Cold Weather Advisory issued December 22 at 1:20AM PST until December 23 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Cover or tend to sensitive crops, plants, and vegetation. Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and \u2026",
    "urgent": false,
    "kind": "nws",
    "link": ""
@@ -70,18 +70,18 @@
  "news": [],
  "history": [
   {
+   "link": "",
+   "message": "Cold Weather Advisory issued December 21 at 6:14PM PST until December 23 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Use caution while traveling outside. Wear appropriate clothing, a hat, and gloves.",
    "time": "2026-12-21T23:59:26.191026-08:00",
    "title": "Cold Weather Advisory",
-   "message": "Cold Weather Advisory issued December 21 at 6:14PM PST until December 23 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Use caution while traveling outside. Wear appropriate clothing, a hat, and gloves.",
-   "urgent": false,
-   "link": ""
+   "urgent": false
   },
   {
+   "link": "",
+   "message": "Cold Weather Advisory issued December 21 at 6:14PM PST until December 22 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Use caution while traveling outside. Wear appropriate clothing, a hat, and gloves.",
    "time": "2026-12-21T23:59:26.191026-08:00",
    "title": "Cold Weather Advisory",
-   "message": "Cold Weather Advisory issued December 21 at 6:14PM PST until December 22 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Use caution while traveling outside. Wear appropriate clothing, a hat, and gloves.",
-   "urgent": false,
-   "link": ""
+   "urgent": false
   },
   {
    "link": "",
