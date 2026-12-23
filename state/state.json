@@ -1,7 +1,7 @@
 {
   "enso": "El Ni\u00f1o Advisory A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
   "failures": {
-    "511 traffic": 59,
+    "511 traffic": 60,
     "Local news": 0,
     "NOAA El Ni\u00f1o status": 0,
     "NWS alerts": 0,
@@ -12,6 +12,13 @@
   },
   "held": [],
   "history": [
+    {
+      "link": "",
+      "message": "Cold Weather Advisory issued December 23 at 8:54AM PST until December 24 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and livestock have adequate food, unfrozen water, and warmth. \u2026",
+      "time": "2026-12-23T12:44:06.045463-08:00",
+      "title": "Cold Weather Advisory",
+      "urgent": false
+    },
     {
       "link": "",
       "message": "Cold Weather Advisory issued December 22 at 8:40AM PST until December 24 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and livestock have adequate food, unfrozen water, and warmth. \u2026",
@@ -232,6 +239,7 @@
   ],
   "last_digest": "2026-12-23",
   "sent": {
+    "nws:urn:oid:2.49.0.1.840.0.04864161192b04a7b5fa35dbc5e9b3f0995e1673.002.2": "2026-12-23T20:44:06.045463+00:00",
     "nws:urn:oid:2.49.0.1.840.0.08019d3a2b10ea62d1061065a27e968b40dc84dc.002.1": "2026-12-22T07:59:26.191026+00:00",
     "nws:urn:oid:2.49.0.1.840.0.08019d3a2b10ea62d1061065a27e968b40dc84dc.002.2": "2026-12-22T07:59:26.191026+00:00",
     "nws:urn:oid:2.49.0.1.840.0.09573ff8b9d80e6435a4ed8141d7ebf88e6f1280.003.2": "2026-12-17T02:57:52.518918+00:00",
@@ -267,12 +275,12 @@
   },
   "status": {
     "511 traffic": {
-      "checked": "2026-12-23T07:13:20.526686-08:00",
+      "checked": "2026-12-23T12:44:06.045463-08:00",
       "error": "HTTPError: HTTP Error 406: Not Acceptable",
       "ok": false
     },
     "Local news": {
-      "checked": "2026-12-23T07:13:20.526686-08:00",
+      "checked": "2026-12-23T12:44:06.045463-08:00",
       "feed_errors": [
         "Google News: HTTPError: HTTP Error 503: Service Unavailable"
       ],
@@ -283,24 +291,24 @@
       "ok": true
     },
     "NWS alerts": {
-      "checked": "2026-12-23T07:13:20.526686-08:00",
+      "checked": "2026-12-23T12:44:06.045463-08:00",
       "ok": true
     },
     "NWS forecast": {
-      "checked": "2026-12-23T07:13:20.526686-08:00",
+      "checked": "2026-12-23T12:44:06.045463-08:00",
       "ok": true
     },
     "NWS rain totals": {
-      "checked": "2026-12-23T07:13:20.526686-08:00",
+      "checked": "2026-12-23T12:44:06.045463-08:00",
       "ok": true
     },
     "Power outages": {
-      "checked": "2026-12-23T07:13:20.526686-08:00",
+      "checked": "2026-12-23T12:44:06.045463-08:00",
       "fields": [],
       "ok": true
     },
     "USGS creeks": {
-      "checked": "2026-12-23T07:13:20.526686-08:00",
+      "checked": "2026-12-23T12:44:06.045463-08:00",
       "ok": true
     }
   }
