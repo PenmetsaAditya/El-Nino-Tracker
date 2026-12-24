@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-23T12:44:06.045463-08:00",
+ "updated": "2026-12-23T16:55:09.586734-08:00",
  "home": "Morgan Hill",
  "enso": "El Ni\u00f1o Advisory A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
  "rain": {
-  "24": 0.0,
-  "72": 1.02
+  "24": 0.01,
+  "72": 1.37
  },
  "forecast": [
   {
    "name": "This Afternoon",
-   "short": "Sunny",
+   "short": "Mostly Sunny",
    "temp": 56,
    "unit": "F",
    "rainChance": 0
@@ -63,11 +63,11 @@
  "news": [],
  "history": [
   {
+   "link": "",
+   "message": "Cold Weather Advisory issued December 23 at 8:54AM PST until December 24 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and livestock have adequate food, unfrozen water, and warmth. \u2026",
    "time": "2026-12-23T12:44:06.045463-08:00",
    "title": "Cold Weather Advisory",
-   "message": "Cold Weather Advisory issued December 23 at 8:54AM PST until December 24 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and livestock have adequate food, unfrozen water, and warmth. \u2026",
-   "urgent": false,
-   "link": ""
+   "urgent": false
   },
   {
    "link": "",
