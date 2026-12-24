@@ -1,64 +1,56 @@
 {
- "updated": "2026-12-24T06:43:17.870528-08:00",
+ "updated": "2026-12-24T12:17:22.878664-08:00",
  "home": "Morgan Hill",
  "enso": "El Ni\u00f1o Advisory A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
  "rain": {
-  "24": 0.59,
-  "72": 1.96
+  "24": 0.55,
+  "72": 1.72
  },
  "forecast": [
   {
-   "name": "Today",
+   "name": "This Afternoon",
    "short": "Mostly Cloudy",
    "temp": 57,
    "unit": "F",
-   "rainChance": 2
+   "rainChance": 0
   },
   {
    "name": "Tonight",
    "short": "Rain",
    "temp": 43,
    "unit": "F",
-   "rainChance": 95
+   "rainChance": 97
   },
   {
    "name": "Christmas Day",
-   "short": "Mostly Sunny",
-   "temp": 60,
+   "short": "Chance Light Rain then Mostly Sunny",
+   "temp": 59,
    "unit": "F",
-   "rainChance": 9
+   "rainChance": 49
   },
   {
    "name": "Friday Night",
-   "short": "Partly Cloudy then Rain",
-   "temp": 42,
+   "short": "Mostly Cloudy then Light Rain",
+   "temp": 45,
    "unit": "F",
-   "rainChance": 81
+   "rainChance": 91
   },
   {
    "name": "Saturday",
    "short": "Rain",
    "temp": 58,
    "unit": "F",
-   "rainChance": 96
+   "rainChance": 99
   },
   {
    "name": "Saturday Night",
-   "short": "Chance Light Rain then Partly Cloudy",
+   "short": "Slight Chance Light Rain then Partly Cloudy",
    "temp": 38,
    "unit": "F",
-   "rainChance": 50
+   "rainChance": 23
   }
  ],
- "current": [
-  {
-   "title": "Cold Weather Advisory",
-   "message": "Cold Weather Advisory issued December 23 at 7:38PM PST until December 24 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and livestock have adequate food, unfrozen water, and warmth. \u2026",
-   "urgent": false,
-   "kind": "nws",
-   "link": ""
-  }
- ],
+ "current": [],
  "creeks": [],
  "news": [],
  "history": [
