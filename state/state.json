@@ -1,7 +1,7 @@
 {
   "enso": "El Ni\u00f1o Advisory A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
   "failures": {
-    "511 traffic": 65,
+    "511 traffic": 66,
     "Local news": 0,
     "NOAA El Ni\u00f1o status": 0,
     "NWS alerts": 0,
@@ -273,12 +273,12 @@
   },
   "status": {
     "511 traffic": {
-      "checked": "2026-12-24T16:30:55.496037-08:00",
+      "checked": "2026-12-24T22:58:33.052513-08:00",
       "error": "HTTPError: HTTP Error 406: Not Acceptable",
       "ok": false
     },
     "Local news": {
-      "checked": "2026-12-24T16:30:55.496037-08:00",
+      "checked": "2026-12-24T22:58:33.052513-08:00",
       "feed_errors": [
         "Google News: HTTPError: HTTP Error 503: Service Unavailable"
       ],
@@ -289,24 +289,24 @@
       "ok": true
     },
     "NWS alerts": {
-      "checked": "2026-12-24T16:30:55.496037-08:00",
+      "checked": "2026-12-24T22:58:33.052513-08:00",
       "ok": true
     },
     "NWS forecast": {
-      "checked": "2026-12-24T16:30:55.496037-08:00",
+      "checked": "2026-12-24T22:58:33.052513-08:00",
       "ok": true
     },
     "NWS rain totals": {
-      "checked": "2026-12-24T16:30:55.496037-08:00",
+      "checked": "2026-12-24T22:58:33.052513-08:00",
       "ok": true
     },
     "Power outages": {
-      "checked": "2026-12-24T16:30:55.496037-08:00",
+      "checked": "2026-12-24T22:58:33.052513-08:00",
       "fields": [],
       "ok": true
     },
     "USGS creeks": {
-      "checked": "2026-12-24T16:30:55.496037-08:00",
+      "checked": "2026-12-24T22:58:33.052513-08:00",
       "ok": true
     }
   }

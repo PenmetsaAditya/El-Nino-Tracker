@@ -1,53 +1,53 @@
 {
- "updated": "2026-12-24T16:30:55.496037-08:00",
+ "updated": "2026-12-24T22:58:33.052513-08:00",
  "home": "Morgan Hill",
  "enso": "El Ni\u00f1o Advisory A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
  "rain": {
-  "24": 0.55,
-  "72": 1.72
+  "24": 0.5,
+  "72": 1.49
  },
  "forecast": [
   {
-   "name": "This Afternoon",
-   "short": "Mostly Cloudy",
-   "temp": 57,
-   "unit": "F",
-   "rainChance": 0
-  },
-  {
    "name": "Tonight",
-   "short": "Rain",
+   "short": "Rain Showers",
    "temp": 43,
    "unit": "F",
-   "rainChance": 97
+   "rainChance": 92
   },
   {
    "name": "Christmas Day",
-   "short": "Chance Light Rain then Mostly Sunny",
+   "short": "Chance Rain Showers then Mostly Sunny",
    "temp": 59,
    "unit": "F",
-   "rainChance": 49
+   "rainChance": 39
   },
   {
    "name": "Friday Night",
-   "short": "Mostly Cloudy then Light Rain",
-   "temp": 45,
+   "short": "Mostly Cloudy then Chance Light Rain",
+   "temp": 44,
    "unit": "F",
-   "rainChance": 91
+   "rainChance": 42
   },
   {
    "name": "Saturday",
    "short": "Rain",
    "temp": 58,
    "unit": "F",
-   "rainChance": 99
+   "rainChance": 100
   },
   {
    "name": "Saturday Night",
-   "short": "Slight Chance Light Rain then Partly Cloudy",
+   "short": "Slight Chance Light Rain then Mostly Clear",
    "temp": 38,
    "unit": "F",
-   "rainChance": 23
+   "rainChance": 16
+  },
+  {
+   "name": "Sunday",
+   "short": "Sunny",
+   "temp": 60,
+   "unit": "F",
+   "rainChance": 0
   }
  ],
  "current": [],
