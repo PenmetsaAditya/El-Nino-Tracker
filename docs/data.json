@@ -1,25 +1,18 @@
 {
- "updated": "2026-12-26T16:07:04.543854-08:00",
+ "updated": "2026-12-26T21:40:12.147544-08:00",
  "home": "Morgan Hill",
  "enso": "El Ni\u00f1o Advisory A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
  "rain": {
-  "24": 0.19,
-  "72": 1.01
+  "24": 0.01,
+  "72": 1.45
  },
  "forecast": [
   {
-   "name": "This Afternoon",
-   "short": "Rain",
-   "temp": 58,
-   "unit": "F",
-   "rainChance": 90
-  },
-  {
    "name": "Tonight",
-   "short": "Slight Chance Light Rain then Partly Cloudy",
+   "short": "Mostly Clear",
    "temp": 40,
    "unit": "F",
-   "rainChance": 16
+   "rainChance": 4
   },
   {
    "name": "Sunday",
@@ -48,16 +41,16 @@
    "temp": 41,
    "unit": "F",
    "rainChance": 81
+  },
+  {
+   "name": "Tuesday",
+   "short": "Rain",
+   "temp": 56,
+   "unit": "F",
+   "rainChance": 97
   }
  ],
  "current": [
-  {
-   "title": "Flood Advisory",
-   "message": "Flood Advisory issued December 26 at 3:32PM PST until December 26 at 5:45PM PST by NWS San Francisco CA\n\nNWS says: Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.\n\nWhat to do:\n- Avoid low underpasses and creek trails.\n- Move cars off low streets and keep drains near your home clear.\n- Sandbags: check Morgan Hill or Santa Clara County sandbag sites.",
-   "urgent": false,
-   "kind": "nws",
-   "link": ""
-  },
   {
    "title": "Cold Weather Advisory",
    "message": "Cold Weather Advisory issued December 26 at 12:39PM PST until December 27 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Be sure to dress in layers if outdoors. Make sure that pets and livestock have adequate food, unfrozen water, and warmth. Cover or tend to sensitive crops, plants, and vegetation.",
@@ -70,11 +63,11 @@
  "news": [],
  "history": [
   {
+   "link": "",
+   "message": "Flood Advisory issued December 26 at 3:32PM PST until December 26 at 5:45PM PST by NWS San Francisco CA\n\nNWS says: Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.\n\nWhat to do:\n- Avoid low underpasses and creek trails.\n- Move cars off low streets and keep drains near your home clear.\n- Sandbags: check Morgan Hill or Santa Clara County sandbag sites.",
    "time": "2026-12-26T16:07:04.543854-08:00",
    "title": "Flood Advisory",
-   "message": "Flood Advisory issued December 26 at 3:32PM PST until December 26 at 5:45PM PST by NWS San Francisco CA\n\nNWS says: Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.\n\nWhat to do:\n- Avoid low underpasses and creek trails.\n- Move cars off low streets and keep drains near your home clear.\n- Sandbags: check Morgan Hill or Santa Clara County sandbag sites.",
-   "urgent": false,
-   "link": ""
+   "urgent": false
   },
   {
    "link": "",
