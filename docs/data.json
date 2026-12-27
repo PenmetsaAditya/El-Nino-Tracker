@@ -1,28 +1,21 @@
 {
- "updated": "2026-12-27T04:07:00.844429-08:00",
+ "updated": "2026-12-27T10:03:02.166925-08:00",
  "home": "Morgan Hill",
  "enso": "El Ni\u00f1o Advisory A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
  "rain": {
-  "24": 0.0,
-  "72": 2.68
+  "24": 0.02,
+  "72": 3.36
  },
  "forecast": [
   {
-   "name": "Overnight",
-   "short": "Mostly Clear",
-   "temp": 40,
-   "unit": "F",
-   "rainChance": 0
-  },
-  {
-   "name": "Sunday",
+   "name": "Today",
    "short": "Sunny",
    "temp": 62,
    "unit": "F",
    "rainChance": 0
   },
   {
-   "name": "Sunday Night",
+   "name": "Tonight",
    "short": "Partly Cloudy",
    "temp": 42,
    "unit": "F",
@@ -48,47 +41,54 @@
    "temp": 55,
    "unit": "F",
    "rainChance": 97
+  },
+  {
+   "name": "Tuesday Night",
+   "short": "Showers And Thunderstorms",
+   "temp": 46,
+   "unit": "F",
+   "rainChance": 100
   }
  ],
  "current": [
   {
    "title": "High Wind Watch",
-   "message": "High Wind Watch issued December 27 at 1:01AM PST until December 30 at 4:00PM PST by NWS San Francisco CA\n\nNWS says: Monitor the latest forecasts and warnings for updates. Winds this strong can make driving extremely difficult, especially for high profile vehicles such as tractor trailers or RVs. Use extra caution and consider delaying unnecessary travel until winds subside. Secure loose outdoor objects that could be blown around or damaged by the wind. Ensure portable heaters are working properly and are used \u2026\n\nWhat to do:\n- Charge phones and battery packs now in case the power goes out.\n- Bring in or tie down patio furniture, bins and decorations.\n- Stay clear of downed power lines and call 911 if you see one.",
+   "message": "High Wind Watch issued December 27 at 9:52AM PST until December 30 at 4:00PM PST by NWS San Francisco CA\n\nNWS says: Monitor the latest forecasts and warnings for updates. Winds this strong can make driving extremely difficult, especially for high profile vehicles such as tractor trailers or RVs. Use extra caution and consider delaying unnecessary travel until winds subside. Secure loose outdoor objects that could be blown around or damaged by the wind.\n\nWhat to do:\n- Charge phones and battery packs now in case the power goes out.\n- Bring in or tie down patio furniture, bins and decorations.\n- Stay clear of downed power lines and call 911 if you see one.",
    "urgent": true,
    "kind": "nws",
    "link": ""
   },
   {
-   "title": "Dense Fog Advisory",
-   "message": "Dense Fog Advisory issued December 27 at 1:01AM PST until December 27 at 10:00AM PST by NWS San Francisco CA\n\nNWS says: Monitor the latest forecasts and warnings for updates. Winds this strong can make driving extremely difficult, especially for high profile vehicles such as tractor trailers or RVs. Use extra caution and consider delaying unnecessary travel until winds subside. Secure loose outdoor objects that could be blown around or damaged by the wind. Ensure portable heaters are working properly and are used \u2026",
+   "title": "Power outage near you",
+   "message": "PG&E outage within 5 miles of Morgan Hill, 108 customers affected, cause: STORM.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
    "urgent": false,
-   "kind": "nws",
-   "link": ""
-  },
-  {
-   "title": "Cold Weather Advisory",
-   "message": "Cold Weather Advisory issued December 27 at 1:01AM PST until December 27 at 10:00AM PST by NWS San Francisco CA\n\nNWS says: Monitor the latest forecasts and warnings for updates. Winds this strong can make driving extremely difficult, especially for high profile vehicles such as tractor trailers or RVs. Use extra caution and consider delaying unnecessary travel until winds subside. Secure loose outdoor objects that could be blown around or damaged by the wind. Ensure portable heaters are working properly and are used \u2026",
-   "urgent": false,
-   "kind": "nws",
-   "link": ""
+   "kind": "power",
+   "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/"
   }
  ],
  "creeks": [],
  "news": [],
  "history": [
   {
-   "time": "2026-12-27T04:07:00.844429-08:00",
-   "title": "Dense Fog Advisory",
-   "message": "Dense Fog Advisory issued December 27 at 1:01AM PST until December 27 at 10:00AM PST by NWS San Francisco CA\n\nNWS says: Monitor the latest forecasts and warnings for updates. Winds this strong can make driving extremely difficult, especially for high profile vehicles such as tractor trailers or RVs. Use extra caution and consider delaying unnecessary travel until winds subside. Secure loose outdoor objects that could be blown around or damaged by the wind. Ensure portable heaters are working properly and are used \u2026",
+   "time": "2026-12-27T10:03:02.166925-08:00",
+   "title": "Power outage near you",
+   "message": "PG&E outage within 5 miles of Morgan Hill, 108 customers affected, cause: STORM.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
    "urgent": false,
-   "link": ""
+   "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/"
   },
   {
+   "link": "",
+   "message": "Dense Fog Advisory issued December 27 at 1:01AM PST until December 27 at 10:00AM PST by NWS San Francisco CA\n\nNWS says: Monitor the latest forecasts and warnings for updates. Winds this strong can make driving extremely difficult, especially for high profile vehicles such as tractor trailers or RVs. Use extra caution and consider delaying unnecessary travel until winds subside. Secure loose outdoor objects that could be blown around or damaged by the wind. Ensure portable heaters are working properly and are used \u2026",
+   "time": "2026-12-27T04:07:00.844429-08:00",
+   "title": "Dense Fog Advisory",
+   "urgent": false
+  },
+  {
+   "link": "",
+   "message": "High Wind Watch issued December 27 at 1:01AM PST until December 30 at 4:00PM PST by NWS San Francisco CA\n\nNWS says: Monitor the latest forecasts and warnings for updates. Winds this strong can make driving extremely difficult, especially for high profile vehicles such as tractor trailers or RVs. Use extra caution and consider delaying unnecessary travel until winds subside. Secure loose outdoor objects that could be blown around or damaged by the wind. Ensure portable heaters are working properly and are used \u2026\n\nWhat to do:\n- Charge phones and battery packs now in case the power goes out.\n- Bring in or tie down patio furniture, bins and decorations.\n- Stay clear of downed power lines and call 911 if you see one.",
    "time": "2026-12-27T04:07:00.844429-08:00",
    "title": "High Wind Watch",
-   "message": "High Wind Watch issued December 27 at 1:01AM PST until December 30 at 4:00PM PST by NWS San Francisco CA\n\nNWS says: Monitor the latest forecasts and warnings for updates. Winds this strong can make driving extremely difficult, especially for high profile vehicles such as tractor trailers or RVs. Use extra caution and consider delaying unnecessary travel until winds subside. Secure loose outdoor objects that could be blown around or damaged by the wind. Ensure portable heaters are working properly and are used \u2026\n\nWhat to do:\n- Charge phones and battery packs now in case the power goes out.\n- Bring in or tie down patio furniture, bins and decorations.\n- Stay clear of downed power lines and call 911 if you see one.",
-   "urgent": true,
-   "link": ""
+   "urgent": true
   },
   {
    "link": "",
@@ -242,13 +242,6 @@
    "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: Not Planned.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
    "time": "2026-12-13T15:58:30.330350-08:00",
    "title": "Power outage near you",
-   "urgent": false
-  },
-  {
-   "link": "",
-   "message": "Cold Weather Advisory issued December 12 at 5:05PM PST until December 14 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and livestock have adequate food, unfrozen water, and warmth. \u2026",
-   "time": "2026-12-13T00:22:58.532374-08:00",
-   "title": "Cold Weather Advisory",
    "urgent": false
   }
  ],
