@@ -1,7 +1,7 @@
 {
   "enso": "El Ni\u00f1o Advisory A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
   "failures": {
-    "511 traffic": 74,
+    "511 traffic": 75,
     "Local news": 0,
     "NOAA El Ni\u00f1o status": 0,
     "NWS alerts": 0,
@@ -14,9 +14,27 @@
     {
       "message": "Cold Weather Advisory issued December 25 at 9:17PM PST until December 27 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Use caution while traveling outside. Wear appropriate clothing, a hat, and gloves.",
       "title": "Cold Weather Advisory"
+    },
+    {
+      "message": "Dense Fog Advisory issued December 27 at 1:01AM PST until December 27 at 10:00AM PST by NWS San Francisco CA\n\nNWS says: Monitor the latest forecasts and warnings for updates. Winds this strong can make driving extremely difficult, especially for high profile vehicles such as tractor trailers or RVs. Use extra caution and consider delaying unnecessary travel until winds subside. Secure loose outdoor objects that could be blown around or damaged by the wind. Ensure portable heaters are working properly and are used \u2026",
+      "title": "Dense Fog Advisory"
     }
   ],
   "history": [
+    {
+      "link": "",
+      "message": "Dense Fog Advisory issued December 27 at 1:01AM PST until December 27 at 10:00AM PST by NWS San Francisco CA\n\nNWS says: Monitor the latest forecasts and warnings for updates. Winds this strong can make driving extremely difficult, especially for high profile vehicles such as tractor trailers or RVs. Use extra caution and consider delaying unnecessary travel until winds subside. Secure loose outdoor objects that could be blown around or damaged by the wind. Ensure portable heaters are working properly and are used \u2026",
+      "time": "2026-12-27T04:07:00.844429-08:00",
+      "title": "Dense Fog Advisory",
+      "urgent": false
+    },
+    {
+      "link": "",
+      "message": "High Wind Watch issued December 27 at 1:01AM PST until December 30 at 4:00PM PST by NWS San Francisco CA\n\nNWS says: Monitor the latest forecasts and warnings for updates. Winds this strong can make driving extremely difficult, especially for high profile vehicles such as tractor trailers or RVs. Use extra caution and consider delaying unnecessary travel until winds subside. Secure loose outdoor objects that could be blown around or damaged by the wind. Ensure portable heaters are working properly and are used \u2026\n\nWhat to do:\n- Charge phones and battery packs now in case the power goes out.\n- Bring in or tie down patio furniture, bins and decorations.\n- Stay clear of downed power lines and call 911 if you see one.",
+      "time": "2026-12-27T04:07:00.844429-08:00",
+      "title": "High Wind Watch",
+      "urgent": true
+    },
     {
       "link": "",
       "message": "Flood Advisory issued December 26 at 3:32PM PST until December 26 at 5:45PM PST by NWS San Francisco CA\n\nNWS says: Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.\n\nWhat to do:\n- Avoid low underpasses and creek trails.\n- Move cars off low streets and keep drains near your home clear.\n- Sandbags: check Morgan Hill or Santa Clara County sandbag sites.",
@@ -262,6 +280,9 @@
     "nws:urn:oid:2.49.0.1.840.0.08019d3a2b10ea62d1061065a27e968b40dc84dc.002.1": "2026-12-22T07:59:26.191026+00:00",
     "nws:urn:oid:2.49.0.1.840.0.08019d3a2b10ea62d1061065a27e968b40dc84dc.002.2": "2026-12-22T07:59:26.191026+00:00",
     "nws:urn:oid:2.49.0.1.840.0.0df48dd03e586468984895e394cb3bdada7e6fd2.002.1": "2026-12-27T05:40:12.147544+00:00",
+    "nws:urn:oid:2.49.0.1.840.0.1baaa0ea2227d8e8662f77948ea94b7344ad690d.001.1": "2026-12-27T12:07:00.844429+00:00",
+    "nws:urn:oid:2.49.0.1.840.0.1baaa0ea2227d8e8662f77948ea94b7344ad690d.001.2": "2026-12-27T12:07:00.844429+00:00",
+    "nws:urn:oid:2.49.0.1.840.0.1baaa0ea2227d8e8662f77948ea94b7344ad690d.001.3": "2026-12-27T12:07:00.844429+00:00",
     "nws:urn:oid:2.49.0.1.840.0.392c303a64255c7b20485d4c32601c36f570aca7.002.1": "2026-12-23T15:13:20.526686+00:00",
     "nws:urn:oid:2.49.0.1.840.0.392c303a64255c7b20485d4c32601c36f570aca7.002.2": "2026-12-23T15:13:20.526686+00:00",
     "nws:urn:oid:2.49.0.1.840.0.3af6a7137dc22f8e9f162fd41319ab92ce4b4477.001.1": "2026-12-21T02:40:06.143534+00:00",
@@ -290,12 +311,12 @@
   },
   "status": {
     "511 traffic": {
-      "checked": "2026-12-26T21:40:12.147544-08:00",
+      "checked": "2026-12-27T04:07:00.844429-08:00",
       "error": "HTTPError: HTTP Error 406: Not Acceptable",
       "ok": false
     },
     "Local news": {
-      "checked": "2026-12-26T21:40:12.147544-08:00",
+      "checked": "2026-12-27T04:07:00.844429-08:00",
       "feed_errors": [
         "Google News: HTTPError: HTTP Error 503: Service Unavailable"
       ],
@@ -306,24 +327,24 @@
       "ok": true
     },
     "NWS alerts": {
-      "checked": "2026-12-26T21:40:12.147544-08:00",
+      "checked": "2026-12-27T04:07:00.844429-08:00",
       "ok": true
     },
     "NWS forecast": {
-      "checked": "2026-12-26T21:40:12.147544-08:00",
+      "checked": "2026-12-27T04:07:00.844429-08:00",
       "ok": true
     },
     "NWS rain totals": {
-      "checked": "2026-12-26T21:40:12.147544-08:00",
+      "checked": "2026-12-27T04:07:00.844429-08:00",
       "ok": true
     },
     "Power outages": {
-      "checked": "2026-12-26T21:40:12.147544-08:00",
+      "checked": "2026-12-27T04:07:00.844429-08:00",
       "fields": [],
       "ok": true
     },
     "USGS creeks": {
-      "checked": "2026-12-26T21:40:12.147544-08:00",
+      "checked": "2026-12-27T04:07:00.844429-08:00",
       "ok": true
     }
   }
