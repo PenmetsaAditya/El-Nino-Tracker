@@ -1,28 +1,21 @@
 {
- "updated": "2026-12-29T03:01:58.340973-08:00",
+ "updated": "2026-12-29T10:48:32.033719-08:00",
  "home": "Morgan Hill",
  "enso": "El Ni\u00f1o Advisory A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
  "rain": {
-  "24": 2.63,
-  "72": 4.94
+  "24": 2.56,
+  "72": 4.48
  },
  "forecast": [
   {
-   "name": "Overnight",
-   "short": "Chance Light Rain",
-   "temp": 42,
-   "unit": "F",
-   "rainChance": 45
-  },
-  {
-   "name": "Tuesday",
+   "name": "Today",
    "short": "Rain",
    "temp": 56,
    "unit": "F",
-   "rainChance": 92
+   "rainChance": 94
   },
   {
-   "name": "Tuesday Night",
+   "name": "Tonight",
    "short": "Showers And Thunderstorms",
    "temp": 49,
    "unit": "F",
@@ -30,30 +23,37 @@
   },
   {
    "name": "Wednesday",
-   "short": "Rain",
+   "short": "Showers And Thunderstorms then Rain",
    "temp": 58,
    "unit": "F",
-   "rainChance": 98
+   "rainChance": 100
   },
   {
    "name": "Wednesday Night",
-   "short": "Light Rain",
-   "temp": 46,
+   "short": "Rain",
+   "temp": 45,
    "unit": "F",
    "rainChance": 97
   },
   {
    "name": "Thursday",
    "short": "Light Rain",
-   "temp": 57,
+   "temp": 56,
    "unit": "F",
-   "rainChance": 97
+   "rainChance": 91
+  },
+  {
+   "name": "Thursday Night",
+   "short": "Light Rain then Showers And Thunderstorms",
+   "temp": 43,
+   "unit": "F",
+   "rainChance": 96
   }
  ],
  "current": [
   {
    "title": "Wind Advisory",
-   "message": "Wind Advisory issued December 29 at 2:35AM PST until December 30 at 7:00AM PST by NWS San Francisco CA\n\nNWS says: Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.\n\nWhat to do:\n- Charge phones and battery packs now in case the power goes out.\n- Bring in or tie down patio furniture, bins and decorations.\n- Stay clear of downed power lines and call 911 if you see one.",
+   "message": "Wind Advisory issued December 29 at 9:54AM PST until December 30 at 7:00AM PST by NWS San Francisco CA\n\nNWS says: Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Be prepared for possible power outages. Ensure that critical electronic devices are charged and to use portable generators appropriately.\n\nWhat to do:\n- Charge phones and battery packs now in case the power goes out.\n- Bring in or tie down patio furniture, bins and decorations.\n- Stay clear of downed power lines and call 911 if you see one.",
    "urgent": false,
    "kind": "nws",
    "link": ""
@@ -66,8 +66,8 @@
    "link": ""
   },
   {
-   "title": "Heavy rain: 2.63 in. expected in 24 hours",
-   "message": "About 2.63 in. of rain in the next 24 hours and 4.94 in. over 3 days in Morgan Hill.\n\nWhat to do:\n- Clear gutters and storm drains near your home.\n- Watch for mudslides on hillside roads and burn scars.\n- Leave extra time on US-101 and Monterey Road.",
+   "title": "Heavy rain: 2.56 in. expected in 24 hours",
+   "message": "About 2.56 in. of rain in the next 24 hours and 4.48 in. over 3 days in Morgan Hill.\n\nWhat to do:\n- Clear gutters and storm drains near your home.\n- Watch for mudslides on hillside roads and burn scars.\n- Leave extra time on US-101 and Monterey Road.",
    "urgent": false,
    "kind": "rain",
    "link": ""
@@ -77,11 +77,11 @@
  "news": [],
  "history": [
   {
+   "link": "",
+   "message": "About 2.63 in. of rain in the next 24 hours and 4.94 in. over 3 days in Morgan Hill.\n\nWhat to do:\n- Clear gutters and storm drains near your home.\n- Watch for mudslides on hillside roads and burn scars.\n- Leave extra time on US-101 and Monterey Road.",
    "time": "2026-12-29T03:01:58.340973-08:00",
    "title": "Heavy rain: 2.63 in. expected in 24 hours",
-   "message": "About 2.63 in. of rain in the next 24 hours and 4.94 in. over 3 days in Morgan Hill.\n\nWhat to do:\n- Clear gutters and storm drains near your home.\n- Watch for mudslides on hillside roads and burn scars.\n- Leave extra time on US-101 and Monterey Road.",
-   "urgent": false,
-   "link": ""
+   "urgent": false
   },
   {
    "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
