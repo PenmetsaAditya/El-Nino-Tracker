@@ -1,7 +1,7 @@
 {
   "enso": "El Ni\u00f1o Advisory A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
   "failures": {
-    "511 traffic": 81,
+    "511 traffic": 82,
     "Local news": 0,
     "NOAA El Ni\u00f1o status": 0,
     "NWS alerts": 0,
@@ -10,8 +10,20 @@
     "Power outages": 0,
     "USGS creeks": 0
   },
-  "held": [],
+  "held": [
+    {
+      "message": "About 2.63 in. of rain in the next 24 hours and 4.94 in. over 3 days in Morgan Hill.\n\nWhat to do:\n- Clear gutters and storm drains near your home.\n- Watch for mudslides on hillside roads and burn scars.\n- Leave extra time on US-101 and Monterey Road.",
+      "title": "Heavy rain: 2.63 in. expected in 24 hours"
+    }
+  ],
   "history": [
+    {
+      "link": "",
+      "message": "About 2.63 in. of rain in the next 24 hours and 4.94 in. over 3 days in Morgan Hill.\n\nWhat to do:\n- Clear gutters and storm drains near your home.\n- Watch for mudslides on hillside roads and burn scars.\n- Leave extra time on US-101 and Monterey Road.",
+      "time": "2026-12-29T03:01:58.340973-08:00",
+      "title": "Heavy rain: 2.63 in. expected in 24 hours",
+      "urgent": false
+    },
     {
       "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
       "message": "PG&E outage within 5 miles of Morgan Hill, 5 customers affected, cause: STORM.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
@@ -342,7 +354,8 @@
     "nws:urn:oid:2.49.0.1.840.0.5ca20b6d865e4fc4d023f9c36de8b6ce559554a8.002.2": "2026-12-28T20:34:27.793921+00:00",
     "nws:urn:oid:2.49.0.1.840.0.611b47eb34630a068b3924652820fc110b6cde03.002.2": "2026-12-23T01:22:34.778915+00:00",
     "nws:urn:oid:2.49.0.1.840.0.611b47eb34630a068b3924652820fc110b6cde03.002.3": "2026-12-23T01:22:34.778915+00:00",
-    "nws:urn:oid:2.49.0.1.840.0.63c75ec0bcfc91e42bb086137b22c213d6163d57.001.1": "2026-12-29T03:13:30.095777+00:00",
+    "nws:urn:oid:2.49.0.1.840.0.63c75ec0bcfc91e42bb086137b22c213d6163d57.001.1": "2026-12-29T11:01:58.340973+00:00",
+    "nws:urn:oid:2.49.0.1.840.0.6aab1ac7145e9a328067c60c92442e2b9d341a6d.002.1": "2026-12-29T11:01:58.340973+00:00",
     "nws:urn:oid:2.49.0.1.840.0.80bf9b4b85771611c69d19f41ee029d0305091ab.004.1": "2026-12-19T14:39:39.715205+00:00",
     "nws:urn:oid:2.49.0.1.840.0.b06b0c5fbdfaed77c8a1f696eaec5f43b5c4cf03.003.1": "2026-12-20T00:22:56.627428+00:00",
     "nws:urn:oid:2.49.0.1.840.0.b5df09ec375ab2b9e8adbf3c9f6e765dc606fbda.001.1": "2026-12-22T15:43:18.362225+00:00",
@@ -358,16 +371,17 @@
     "power:438455": "2026-12-27T22:13:52.577852+00:00",
     "power:438994": "2026-12-28T20:34:27.793921+00:00",
     "power:439038": "2026-12-28T20:34:27.793921+00:00",
-    "power:439283": "2026-12-28T20:34:27.793921+00:00"
+    "power:439283": "2026-12-28T20:34:27.793921+00:00",
+    "rain:2026-12-29": "2026-12-29T11:01:58.340973+00:00"
   },
   "status": {
     "511 traffic": {
-      "checked": "2026-12-28T19:13:30.095777-08:00",
+      "checked": "2026-12-29T03:01:58.340973-08:00",
       "error": "HTTPError: HTTP Error 406: Not Acceptable",
       "ok": false
     },
     "Local news": {
-      "checked": "2026-12-28T19:13:30.095777-08:00",
+      "checked": "2026-12-29T03:01:58.340973-08:00",
       "feed_errors": [
         "Google News: HTTPError: HTTP Error 503: Service Unavailable"
       ],
@@ -378,24 +392,24 @@
       "ok": true
     },
     "NWS alerts": {
-      "checked": "2026-12-28T19:13:30.095777-08:00",
+      "checked": "2026-12-29T03:01:58.340973-08:00",
       "ok": true
     },
     "NWS forecast": {
-      "checked": "2026-12-28T19:13:30.095777-08:00",
+      "checked": "2026-12-29T03:01:58.340973-08:00",
       "ok": true
     },
     "NWS rain totals": {
-      "checked": "2026-12-28T19:13:30.095777-08:00",
+      "checked": "2026-12-29T03:01:58.340973-08:00",
       "ok": true
     },
     "Power outages": {
-      "checked": "2026-12-28T19:13:30.095777-08:00",
+      "checked": "2026-12-29T03:01:58.340973-08:00",
       "fields": [],
       "ok": true
     },
     "USGS creeks": {
-      "checked": "2026-12-28T19:13:30.095777-08:00",
+      "checked": "2026-12-29T03:01:58.340973-08:00",
       "ok": true
     }
   }

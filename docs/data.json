@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-28T19:13:30.095777-08:00",
+ "updated": "2026-12-29T03:01:58.340973-08:00",
  "home": "Morgan Hill",
  "enso": "El Ni\u00f1o Advisory A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
  "rain": {
-  "24": 0.75,
-  "72": 4.7
+  "24": 2.63,
+  "72": 4.94
  },
  "forecast": [
   {
-   "name": "Tonight",
-   "short": "Light Rain",
+   "name": "Overnight",
+   "short": "Chance Light Rain",
    "temp": 42,
    "unit": "F",
-   "rainChance": 82
+   "rainChance": 45
   },
   {
    "name": "Tuesday",
@@ -24,27 +24,27 @@
   {
    "name": "Tuesday Night",
    "short": "Showers And Thunderstorms",
-   "temp": 48,
+   "temp": 49,
    "unit": "F",
    "rainChance": 100
   },
   {
    "name": "Wednesday",
    "short": "Rain",
-   "temp": 59,
+   "temp": 58,
    "unit": "F",
-   "rainChance": 100
+   "rainChance": 98
   },
   {
    "name": "Wednesday Night",
-   "short": "Rain",
+   "short": "Light Rain",
    "temp": 46,
    "unit": "F",
    "rainChance": 97
   },
   {
    "name": "Thursday",
-   "short": "Showers And Thunderstorms",
+   "short": "Light Rain",
    "temp": 57,
    "unit": "F",
    "rainChance": 97
@@ -53,7 +53,7 @@
  "current": [
   {
    "title": "Wind Advisory",
-   "message": "Wind Advisory issued December 28 at 6:46PM PST until December 30 at 7:00AM PST by NWS San Francisco CA\n\nNWS says: Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Be prepared for possible power outages. Ensure that critical electronic devices are charged and to use portable generators appropriately.\n\nWhat to do:\n- Charge phones and battery packs now in case the power goes out.\n- Bring in or tie down patio furniture, bins and decorations.\n- Stay clear of downed power lines and call 911 if you see one.",
+   "message": "Wind Advisory issued December 29 at 2:35AM PST until December 30 at 7:00AM PST by NWS San Francisco CA\n\nNWS says: Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.\n\nWhat to do:\n- Charge phones and battery packs now in case the power goes out.\n- Bring in or tie down patio furniture, bins and decorations.\n- Stay clear of downed power lines and call 911 if you see one.",
    "urgent": false,
    "kind": "nws",
    "link": ""
@@ -64,11 +64,25 @@
    "urgent": true,
    "kind": "nws",
    "link": ""
+  },
+  {
+   "title": "Heavy rain: 2.63 in. expected in 24 hours",
+   "message": "About 2.63 in. of rain in the next 24 hours and 4.94 in. over 3 days in Morgan Hill.\n\nWhat to do:\n- Clear gutters and storm drains near your home.\n- Watch for mudslides on hillside roads and burn scars.\n- Leave extra time on US-101 and Monterey Road.",
+   "urgent": false,
+   "kind": "rain",
+   "link": ""
   }
  ],
  "creeks": [],
  "news": [],
  "history": [
+  {
+   "time": "2026-12-29T03:01:58.340973-08:00",
+   "title": "Heavy rain: 2.63 in. expected in 24 hours",
+   "message": "About 2.63 in. of rain in the next 24 hours and 4.94 in. over 3 days in Morgan Hill.\n\nWhat to do:\n- Clear gutters and storm drains near your home.\n- Watch for mudslides on hillside roads and burn scars.\n- Leave extra time on US-101 and Monterey Road.",
+   "urgent": false,
+   "link": ""
+  },
   {
    "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
    "message": "PG&E outage within 5 miles of Morgan Hill, 5 customers affected, cause: STORM.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
@@ -233,13 +247,6 @@
   {
    "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
    "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: PATROLLING.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
-   "time": "2026-12-17T12:19:43.615442-08:00",
-   "title": "Power outage near you",
-   "urgent": false
-  },
-  {
-   "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
-   "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: Not Planned.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
    "time": "2026-12-17T12:19:43.615442-08:00",
    "title": "Power outage near you",
    "urgent": false
