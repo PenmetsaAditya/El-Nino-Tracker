@@ -1,7 +1,7 @@
 {
   "enso": "El Ni\u00f1o Advisory A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
   "failures": {
-    "511 traffic": 92,
+    "511 traffic": 93,
     "Local news": 0,
     "NOAA El Ni\u00f1o status": 0,
     "NWS alerts": 0,
@@ -10,8 +10,20 @@
     "Power outages": 0,
     "USGS creeks": 0
   },
-  "held": [],
+  "held": [
+    {
+      "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: STORM.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
+      "title": "Power outage near you"
+    }
+  ],
   "history": [
+    {
+      "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
+      "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: STORM.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
+      "time": "2027-01-01T02:36:49.033860-08:00",
+      "title": "Power outage near you",
+      "urgent": false
+    },
     {
       "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
       "message": "PG&E outage within 5 miles of Morgan Hill, 32 customers affected, cause: STORM.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
@@ -354,24 +366,15 @@
       "time": "2026-12-27T04:07:00.844429-08:00",
       "title": "Dense Fog Advisory",
       "urgent": false
-    },
-    {
-      "link": "",
-      "message": "High Wind Watch issued December 27 at 1:01AM PST until December 30 at 4:00PM PST by NWS San Francisco CA\n\nNWS says: Monitor the latest forecasts and warnings for updates. Winds this strong can make driving extremely difficult, especially for high profile vehicles such as tractor trailers or RVs. Use extra caution and consider delaying unnecessary travel until winds subside. Secure loose outdoor objects that could be blown around or damaged by the wind. Ensure portable heaters are working properly and are used \u2026\n\nWhat to do:\n- Charge phones and battery packs now in case the power goes out.\n- Bring in or tie down patio furniture, bins and decorations.\n- Stay clear of downed power lines and call 911 if you see one.",
-      "time": "2026-12-27T04:07:00.844429-08:00",
-      "title": "High Wind Watch",
-      "urgent": true
     }
   ],
   "last_digest": "2026-12-31",
   "sent": {
     "news:1838aacd8d55": "2026-12-30T20:53:45.702809+00:00",
-    "news:245d7c6c45d8": "2027-01-01T02:45:46.875252+00:00",
-    "news:4f1916d83ec2": "2027-01-01T02:45:46.875252+00:00",
-    "news:98e33c726826": "2027-01-01T02:45:46.875252+00:00",
+    "news:245d7c6c45d8": "2027-01-01T10:36:49.033860+00:00",
+    "news:4f1916d83ec2": "2027-01-01T10:36:49.033860+00:00",
+    "news:98e33c726826": "2027-01-01T10:36:49.033860+00:00",
     "nws:urn:oid:2.49.0.1.840.0.04864161192b04a7b5fa35dbc5e9b3f0995e1673.002.2": "2026-12-24T00:55:09.586734+00:00",
-    "nws:urn:oid:2.49.0.1.840.0.08019d3a2b10ea62d1061065a27e968b40dc84dc.002.1": "2026-12-22T07:59:26.191026+00:00",
-    "nws:urn:oid:2.49.0.1.840.0.08019d3a2b10ea62d1061065a27e968b40dc84dc.002.2": "2026-12-22T07:59:26.191026+00:00",
     "nws:urn:oid:2.49.0.1.840.0.0df48dd03e586468984895e394cb3bdada7e6fd2.002.1": "2026-12-27T05:40:12.147544+00:00",
     "nws:urn:oid:2.49.0.1.840.0.16f5d5a025aa1ff16dac24ab2d77d75fed8ec368.002.1": "2026-12-29T03:13:30.095777+00:00",
     "nws:urn:oid:2.49.0.1.840.0.1baaa0ea2227d8e8662f77948ea94b7344ad690d.001.1": "2026-12-27T12:07:00.844429+00:00",
@@ -432,22 +435,23 @@
     "power:447537": "2026-12-31T16:39:08.794321+00:00",
     "power:447724": "2026-12-31T16:39:08.794321+00:00",
     "power:448108": "2027-01-01T02:45:46.875252+00:00",
-    "power:448438": "2027-01-01T02:45:46.875252+00:00",
+    "power:448438": "2027-01-01T10:36:49.033860+00:00",
     "power:448825": "2026-12-31T22:14:24.834364+00:00",
     "power:448924": "2026-12-31T22:14:24.834364+00:00",
     "power:448936": "2027-01-01T02:45:46.875252+00:00",
     "power:449006": "2027-01-01T02:45:46.875252+00:00",
-    "power:449126": "2027-01-01T02:45:46.875252+00:00",
+    "power:449126": "2027-01-01T10:36:49.033860+00:00",
+    "power:449844": "2027-01-01T10:36:49.033860+00:00",
     "rain:2026-12-29": "2026-12-30T06:16:16.782438+00:00"
   },
   "status": {
     "511 traffic": {
-      "checked": "2026-12-31T18:45:46.875252-08:00",
+      "checked": "2027-01-01T02:36:49.033860-08:00",
       "error": "HTTPError: HTTP Error 406: Not Acceptable",
       "ok": false
     },
     "Local news": {
-      "checked": "2026-12-31T18:45:46.875252-08:00",
+      "checked": "2027-01-01T02:36:49.033860-08:00",
       "feed_errors": [
         "Google News: HTTPError: HTTP Error 503: Service Unavailable"
       ],
@@ -458,19 +462,19 @@
       "ok": true
     },
     "NWS alerts": {
-      "checked": "2026-12-31T18:45:46.875252-08:00",
+      "checked": "2027-01-01T02:36:49.033860-08:00",
       "ok": true
     },
     "NWS forecast": {
-      "checked": "2026-12-31T18:45:46.875252-08:00",
+      "checked": "2027-01-01T02:36:49.033860-08:00",
       "ok": true
     },
     "NWS rain totals": {
-      "checked": "2026-12-31T18:45:46.875252-08:00",
+      "checked": "2027-01-01T02:36:49.033860-08:00",
       "ok": true
     },
     "Power outages": {
-      "checked": "2026-12-31T18:45:46.875252-08:00",
+      "checked": "2027-01-01T02:36:49.033860-08:00",
       "fields": [
         "Cause",
         "County",
@@ -491,7 +495,7 @@
       "ok": true
     },
     "USGS creeks": {
-      "checked": "2026-12-31T18:45:46.875252-08:00",
+      "checked": "2027-01-01T02:36:49.033860-08:00",
       "ok": true
     }
   }
