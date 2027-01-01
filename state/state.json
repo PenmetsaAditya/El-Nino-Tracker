@@ -1,7 +1,7 @@
 {
   "enso": "El Ni\u00f1o Advisory A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
   "failures": {
-    "511 traffic": 93,
+    "511 traffic": 94,
     "Local news": 0,
     "NOAA El Ni\u00f1o status": 0,
     "NWS alerts": 0,
@@ -10,13 +10,36 @@
     "Power outages": 0,
     "USGS creeks": 0
   },
-  "held": [
-    {
-      "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: STORM.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
-      "title": "Power outage near you"
-    }
-  ],
+  "held": [],
   "history": [
+    {
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOTdHMTRVdWR3SHdvMW9OY2R2bV9PZ29vVXlaZHRXbnc0RWh2dmVhWld3aFptZWlKYm5jbktDd24xNGFpV2JJTXBZVTZHeFNYaU1ZQk0xV2h5VzVJRGY4MjJWb1g4aUpDbUJzWlRPRTFadVBVbFEtb083X2NOcF93V210MFpKSkpiXzRSOEFjdXlSd0VWNnlsaGgtNHNHcWlDb3lMTHNEclhTbWY2NllUdWdJY0t2Q3djVVNV?oc=5",
+      "message": "From Google News. Tap to read.",
+      "time": "2027-01-01T10:32:22.367997-08:00",
+      "title": "Local news: Morgan Hill Campgrounds Ordered to Evacuate as Uvas Creek Flooding Turns Life-Threatening - Hoodline",
+      "urgent": false
+    },
+    {
+      "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
+      "message": "PG&E outage within 5 miles of Morgan Hill, 6 customers affected, cause: STORM.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
+      "time": "2027-01-01T10:32:22.367997-08:00",
+      "title": "Power outage near you",
+      "urgent": false
+    },
+    {
+      "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
+      "message": "PG&E outage within 5 miles of Morgan Hill, 4 customers affected, cause: Awaiting Investigation.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
+      "time": "2027-01-01T10:32:22.367997-08:00",
+      "title": "Power outage near you",
+      "urgent": false
+    },
+    {
+      "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
+      "message": "PG&E outage within 5 miles of Morgan Hill, 2 customers affected, cause: TREE CONTACT.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
+      "time": "2027-01-01T10:32:22.367997-08:00",
+      "title": "Power outage near you",
+      "urgent": false
+    },
     {
       "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
       "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: STORM.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
@@ -338,42 +361,15 @@
       "time": "2026-12-27T14:13:52.577852-08:00",
       "title": "Power outage near you",
       "urgent": false
-    },
-    {
-      "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
-      "message": "PG&E outage within 5 miles of Morgan Hill, 57 customers affected, cause: STORM.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
-      "time": "2026-12-27T14:13:52.577852-08:00",
-      "title": "Power outage near you",
-      "urgent": false
-    },
-    {
-      "link": "",
-      "message": "Flood Watch issued December 27 at 10:41AM PST until January 2 at 4:00AM PST by NWS San Francisco CA\n\nNWS says: You should monitor later forecasts and be alert for possible Flood Warnings. Those living in areas prone to flooding should be prepared to take action should flooding develop.\n\nWhat to do:\n- Avoid low underpasses and creek trails.\n- Move cars off low streets and keep drains near your home clear.\n- Sandbags: check Morgan Hill or Santa Clara County sandbag sites.",
-      "time": "2026-12-27T14:13:52.577852-08:00",
-      "title": "Flood Watch",
-      "urgent": true
-    },
-    {
-      "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
-      "message": "PG&E outage within 5 miles of Morgan Hill, 108 customers affected, cause: STORM.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
-      "time": "2026-12-27T10:03:02.166925-08:00",
-      "title": "Power outage near you",
-      "urgent": false
-    },
-    {
-      "link": "",
-      "message": "Dense Fog Advisory issued December 27 at 1:01AM PST until December 27 at 10:00AM PST by NWS San Francisco CA\n\nNWS says: Monitor the latest forecasts and warnings for updates. Winds this strong can make driving extremely difficult, especially for high profile vehicles such as tractor trailers or RVs. Use extra caution and consider delaying unnecessary travel until winds subside. Secure loose outdoor objects that could be blown around or damaged by the wind. Ensure portable heaters are working properly and are used \u2026",
-      "time": "2026-12-27T04:07:00.844429-08:00",
-      "title": "Dense Fog Advisory",
-      "urgent": false
     }
   ],
-  "last_digest": "2026-12-31",
+  "last_digest": "2027-01-01",
   "sent": {
     "news:1838aacd8d55": "2026-12-30T20:53:45.702809+00:00",
     "news:245d7c6c45d8": "2027-01-01T10:36:49.033860+00:00",
-    "news:4f1916d83ec2": "2027-01-01T10:36:49.033860+00:00",
-    "news:98e33c726826": "2027-01-01T10:36:49.033860+00:00",
+    "news:3e813c14e45f": "2027-01-01T18:32:22.367997+00:00",
+    "news:4f1916d83ec2": "2027-01-01T18:32:22.367997+00:00",
+    "news:98e33c726826": "2027-01-01T18:32:22.367997+00:00",
     "nws:urn:oid:2.49.0.1.840.0.04864161192b04a7b5fa35dbc5e9b3f0995e1673.002.2": "2026-12-24T00:55:09.586734+00:00",
     "nws:urn:oid:2.49.0.1.840.0.0df48dd03e586468984895e394cb3bdada7e6fd2.002.1": "2026-12-27T05:40:12.147544+00:00",
     "nws:urn:oid:2.49.0.1.840.0.16f5d5a025aa1ff16dac24ab2d77d75fed8ec368.002.1": "2026-12-29T03:13:30.095777+00:00",
@@ -393,8 +389,6 @@
     "nws:urn:oid:2.49.0.1.840.0.8395abe60de76c394b1e19dbb391ed33db2569d0.001.1": "2026-12-30T20:53:45.702809+00:00",
     "nws:urn:oid:2.49.0.1.840.0.991308ae858d621be08b4c2e56e3c8c2c99abd55.001.1": "2026-12-31T16:39:08.794321+00:00",
     "nws:urn:oid:2.49.0.1.840.0.b2756f7b34873ba5040a6c6a57aa1f8c7b347758.001.1": "2027-01-01T02:45:46.875252+00:00",
-    "nws:urn:oid:2.49.0.1.840.0.b5df09ec375ab2b9e8adbf3c9f6e765dc606fbda.001.1": "2026-12-22T15:43:18.362225+00:00",
-    "nws:urn:oid:2.49.0.1.840.0.b5df09ec375ab2b9e8adbf3c9f6e765dc606fbda.001.2": "2026-12-22T15:43:18.362225+00:00",
     "nws:urn:oid:2.49.0.1.840.0.b625d7864517cfc2b170cb2a46e5869f831fb7b3.001.1": "2026-12-31T08:27:13.240752+00:00",
     "nws:urn:oid:2.49.0.1.840.0.bce5a8f90750a2e0378849510be5cfa74455b8ad.001.3": "2026-12-28T09:48:17.145782+00:00",
     "nws:urn:oid:2.49.0.1.840.0.bd64a530425cb279d0f40f6b115782c32f8e9414.002.1": "2026-12-30T00:03:33.021102+00:00",
@@ -435,46 +429,49 @@
     "power:447537": "2026-12-31T16:39:08.794321+00:00",
     "power:447724": "2026-12-31T16:39:08.794321+00:00",
     "power:448108": "2027-01-01T02:45:46.875252+00:00",
-    "power:448438": "2027-01-01T10:36:49.033860+00:00",
+    "power:448438": "2027-01-01T18:32:22.367997+00:00",
     "power:448825": "2026-12-31T22:14:24.834364+00:00",
     "power:448924": "2026-12-31T22:14:24.834364+00:00",
     "power:448936": "2027-01-01T02:45:46.875252+00:00",
     "power:449006": "2027-01-01T02:45:46.875252+00:00",
     "power:449126": "2027-01-01T10:36:49.033860+00:00",
     "power:449844": "2027-01-01T10:36:49.033860+00:00",
+    "power:450167": "2027-01-01T18:32:22.367997+00:00",
+    "power:450266": "2027-01-01T18:32:22.367997+00:00",
+    "power:450279": "2027-01-01T18:32:22.367997+00:00",
     "rain:2026-12-29": "2026-12-30T06:16:16.782438+00:00"
   },
   "status": {
     "511 traffic": {
-      "checked": "2027-01-01T02:36:49.033860-08:00",
+      "checked": "2027-01-01T10:32:22.367997-08:00",
       "error": "HTTPError: HTTP Error 406: Not Acceptable",
       "ok": false
     },
     "Local news": {
-      "checked": "2027-01-01T02:36:49.033860-08:00",
+      "checked": "2027-01-01T10:32:22.367997-08:00",
       "feed_errors": [
         "Google News: HTTPError: HTTP Error 503: Service Unavailable"
       ],
       "ok": true
     },
     "NOAA El Ni\u00f1o status": {
-      "checked": "2026-12-31T08:39:08.794321-08:00",
+      "checked": "2027-01-01T10:32:22.367997-08:00",
       "ok": true
     },
     "NWS alerts": {
-      "checked": "2027-01-01T02:36:49.033860-08:00",
+      "checked": "2027-01-01T10:32:22.367997-08:00",
       "ok": true
     },
     "NWS forecast": {
-      "checked": "2027-01-01T02:36:49.033860-08:00",
+      "checked": "2027-01-01T10:32:22.367997-08:00",
       "ok": true
     },
     "NWS rain totals": {
-      "checked": "2027-01-01T02:36:49.033860-08:00",
+      "checked": "2027-01-01T10:32:22.367997-08:00",
       "ok": true
     },
     "Power outages": {
-      "checked": "2027-01-01T02:36:49.033860-08:00",
+      "checked": "2027-01-01T10:32:22.367997-08:00",
       "fields": [
         "Cause",
         "County",
@@ -495,7 +492,7 @@
       "ok": true
     },
     "USGS creeks": {
-      "checked": "2027-01-01T02:36:49.033860-08:00",
+      "checked": "2027-01-01T10:32:22.367997-08:00",
       "ok": true
     }
   }
