@@ -1,7 +1,7 @@
 {
   "enso": "El Ni\u00f1o Advisory A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
   "failures": {
-    "511 traffic": 94,
+    "511 traffic": 95,
     "Local news": 0,
     "NOAA El Ni\u00f1o status": 0,
     "NWS alerts": 0,
@@ -12,6 +12,13 @@
   },
   "held": [],
   "history": [
+    {
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9icU5zNks0dTNqam9rVGtUVnRyLVA5eVZFNnpOOFZSODVPMjlrMEQ5a2tuVlpIQlVnVlRiaHBWN2VKbFYtQzE3X0tERHZIRm9YeUVWNDRxRHRpd2VkNkRSc1hOYlBpNGswX1pTVlBETEtiaWgzaGhOVHh3?oc=5",
+      "message": "From Google News. Tap to read.",
+      "time": "2027-01-01T16:12:00.557760-08:00",
+      "title": "Local news: Heavy rains cause flooding in Morgan Hill - Morgan Hill Times",
+      "urgent": false
+    },
     {
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOTdHMTRVdWR3SHdvMW9OY2R2bV9PZ29vVXlaZHRXbnc0RWh2dmVhWld3aFptZWlKYm5jbktDd24xNGFpV2JJTXBZVTZHeFNYaU1ZQk0xV2h5VzVJRGY4MjJWb1g4aUpDbUJzWlRPRTFadVBVbFEtb083X2NOcF93V210MFpKSkpiXzRSOEFjdXlSd0VWNnlsaGgtNHNHcWlDb3lMTHNEclhTbWY2NllUdWdJY0t2Q3djVVNV?oc=5",
       "message": "From Google News. Tap to read.",
@@ -354,21 +361,15 @@
       "time": "2026-12-28T12:34:27.793921-08:00",
       "title": "Wind Advisory",
       "urgent": false
-    },
-    {
-      "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
-      "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: STORM.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
-      "time": "2026-12-27T14:13:52.577852-08:00",
-      "title": "Power outage near you",
-      "urgent": false
     }
   ],
   "last_digest": "2027-01-01",
   "sent": {
     "news:1838aacd8d55": "2026-12-30T20:53:45.702809+00:00",
     "news:245d7c6c45d8": "2027-01-01T10:36:49.033860+00:00",
-    "news:3e813c14e45f": "2027-01-01T18:32:22.367997+00:00",
-    "news:4f1916d83ec2": "2027-01-01T18:32:22.367997+00:00",
+    "news:3e813c14e45f": "2027-01-02T00:12:00.557760+00:00",
+    "news:4f1916d83ec2": "2027-01-02T00:12:00.557760+00:00",
+    "news:6783afcc3d6f": "2027-01-02T00:12:00.557760+00:00",
     "news:98e33c726826": "2027-01-01T18:32:22.367997+00:00",
     "nws:urn:oid:2.49.0.1.840.0.04864161192b04a7b5fa35dbc5e9b3f0995e1673.002.2": "2026-12-24T00:55:09.586734+00:00",
     "nws:urn:oid:2.49.0.1.840.0.0df48dd03e586468984895e394cb3bdada7e6fd2.002.1": "2026-12-27T05:40:12.147544+00:00",
@@ -429,7 +430,7 @@
     "power:447537": "2026-12-31T16:39:08.794321+00:00",
     "power:447724": "2026-12-31T16:39:08.794321+00:00",
     "power:448108": "2027-01-01T02:45:46.875252+00:00",
-    "power:448438": "2027-01-01T18:32:22.367997+00:00",
+    "power:448438": "2027-01-02T00:12:00.557760+00:00",
     "power:448825": "2026-12-31T22:14:24.834364+00:00",
     "power:448924": "2026-12-31T22:14:24.834364+00:00",
     "power:448936": "2027-01-01T02:45:46.875252+00:00",
@@ -437,18 +438,18 @@
     "power:449126": "2027-01-01T10:36:49.033860+00:00",
     "power:449844": "2027-01-01T10:36:49.033860+00:00",
     "power:450167": "2027-01-01T18:32:22.367997+00:00",
-    "power:450266": "2027-01-01T18:32:22.367997+00:00",
+    "power:450266": "2027-01-02T00:12:00.557760+00:00",
     "power:450279": "2027-01-01T18:32:22.367997+00:00",
     "rain:2026-12-29": "2026-12-30T06:16:16.782438+00:00"
   },
   "status": {
     "511 traffic": {
-      "checked": "2027-01-01T10:32:22.367997-08:00",
+      "checked": "2027-01-01T16:12:00.557760-08:00",
       "error": "HTTPError: HTTP Error 406: Not Acceptable",
       "ok": false
     },
     "Local news": {
-      "checked": "2027-01-01T10:32:22.367997-08:00",
+      "checked": "2027-01-01T16:12:00.557760-08:00",
       "feed_errors": [
         "Google News: HTTPError: HTTP Error 503: Service Unavailable"
       ],
@@ -459,19 +460,19 @@
       "ok": true
     },
     "NWS alerts": {
-      "checked": "2027-01-01T10:32:22.367997-08:00",
+      "checked": "2027-01-01T16:12:00.557760-08:00",
       "ok": true
     },
     "NWS forecast": {
-      "checked": "2027-01-01T10:32:22.367997-08:00",
+      "checked": "2027-01-01T16:12:00.557760-08:00",
       "ok": true
     },
     "NWS rain totals": {
-      "checked": "2027-01-01T10:32:22.367997-08:00",
+      "checked": "2027-01-01T16:12:00.557760-08:00",
       "ok": true
     },
     "Power outages": {
-      "checked": "2027-01-01T10:32:22.367997-08:00",
+      "checked": "2027-01-01T16:12:00.557760-08:00",
       "fields": [
         "Cause",
         "County",
@@ -492,7 +493,7 @@
       "ok": true
     },
     "USGS creeks": {
-      "checked": "2027-01-01T10:32:22.367997-08:00",
+      "checked": "2027-01-01T16:12:00.557760-08:00",
       "ok": true
     }
   }
