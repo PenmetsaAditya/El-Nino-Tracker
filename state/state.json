@@ -1,7 +1,7 @@
 {
   "enso": "El Ni\u00f1o Advisory A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
   "failures": {
-    "511 traffic": 95,
+    "511 traffic": 96,
     "Local news": 0,
     "NOAA El Ni\u00f1o status": 0,
     "NWS alerts": 0,
@@ -10,8 +10,20 @@
     "Power outages": 0,
     "USGS creeks": 0
   },
-  "held": [],
+  "held": [
+    {
+      "message": "Cold Weather Advisory issued January 1 at 10:05PM PST until January 2 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and livestock have adequate food, unfrozen water, and warmth. \u2026",
+      "title": "Cold Weather Advisory"
+    }
+  ],
   "history": [
+    {
+      "link": "",
+      "message": "Cold Weather Advisory issued January 1 at 10:05PM PST until January 2 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and livestock have adequate food, unfrozen water, and warmth. \u2026",
+      "time": "2027-01-01T22:15:36.285130-08:00",
+      "title": "Cold Weather Advisory",
+      "urgent": false
+    },
     {
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9icU5zNks0dTNqam9rVGtUVnRyLVA5eVZFNnpOOFZSODVPMjlrMEQ5a2tuVlpIQlVnVlRiaHBWN2VKbFYtQzE3X0tERHZIRm9YeUVWNDRxRHRpd2VkNkRSc1hOYlBpNGswX1pTVlBETEtiaWgzaGhOVHh3?oc=5",
       "message": "From Google News. Tap to read.",
@@ -354,20 +366,13 @@
       "time": "2026-12-28T12:34:27.793921-08:00",
       "title": "Power outage near you",
       "urgent": false
-    },
-    {
-      "link": "",
-      "message": "Wind Advisory issued December 28 at 10:57AM PST until December 30 at 7:00AM PST by NWS San Francisco CA\n\nNWS says: Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Be prepared for possible power outages. Ensure that critical electronic devices are charged and to use portable generators appropriately.\n\nWhat to do:\n- Charge phones and battery packs now in case the power goes out.\n- Bring in or tie down patio furniture, bins and decorations.\n- Stay clear of downed power lines and call 911 if you see one.",
-      "time": "2026-12-28T12:34:27.793921-08:00",
-      "title": "Wind Advisory",
-      "urgent": false
     }
   ],
   "last_digest": "2027-01-01",
   "sent": {
     "news:1838aacd8d55": "2026-12-30T20:53:45.702809+00:00",
     "news:245d7c6c45d8": "2027-01-01T10:36:49.033860+00:00",
-    "news:3e813c14e45f": "2027-01-02T00:12:00.557760+00:00",
+    "news:3e813c14e45f": "2027-01-02T06:15:36.285130+00:00",
     "news:4f1916d83ec2": "2027-01-02T00:12:00.557760+00:00",
     "news:6783afcc3d6f": "2027-01-02T00:12:00.557760+00:00",
     "news:98e33c726826": "2027-01-01T18:32:22.367997+00:00",
@@ -383,10 +388,9 @@
     "nws:urn:oid:2.49.0.1.840.0.392c303a64255c7b20485d4c32601c36f570aca7.002.2": "2026-12-23T15:13:20.526686+00:00",
     "nws:urn:oid:2.49.0.1.840.0.4e2036905ec7de38b84417fca44b1ddc28b2bfd6.001.1": "2026-12-27T00:07:04.543854+00:00",
     "nws:urn:oid:2.49.0.1.840.0.5ca20b6d865e4fc4d023f9c36de8b6ce559554a8.002.2": "2026-12-28T20:34:27.793921+00:00",
-    "nws:urn:oid:2.49.0.1.840.0.611b47eb34630a068b3924652820fc110b6cde03.002.2": "2026-12-23T01:22:34.778915+00:00",
-    "nws:urn:oid:2.49.0.1.840.0.611b47eb34630a068b3924652820fc110b6cde03.002.3": "2026-12-23T01:22:34.778915+00:00",
     "nws:urn:oid:2.49.0.1.840.0.63c75ec0bcfc91e42bb086137b22c213d6163d57.001.1": "2026-12-29T18:48:32.033719+00:00",
     "nws:urn:oid:2.49.0.1.840.0.6aab1ac7145e9a328067c60c92442e2b9d341a6d.002.1": "2026-12-29T11:01:58.340973+00:00",
+    "nws:urn:oid:2.49.0.1.840.0.701fb0540ad4c2f82deceb2d1e984c28f78820f4.001.1": "2027-01-02T06:15:36.285130+00:00",
     "nws:urn:oid:2.49.0.1.840.0.8395abe60de76c394b1e19dbb391ed33db2569d0.001.1": "2026-12-30T20:53:45.702809+00:00",
     "nws:urn:oid:2.49.0.1.840.0.991308ae858d621be08b4c2e56e3c8c2c99abd55.001.1": "2026-12-31T16:39:08.794321+00:00",
     "nws:urn:oid:2.49.0.1.840.0.b2756f7b34873ba5040a6c6a57aa1f8c7b347758.001.1": "2027-01-01T02:45:46.875252+00:00",
@@ -430,7 +434,7 @@
     "power:447537": "2026-12-31T16:39:08.794321+00:00",
     "power:447724": "2026-12-31T16:39:08.794321+00:00",
     "power:448108": "2027-01-01T02:45:46.875252+00:00",
-    "power:448438": "2027-01-02T00:12:00.557760+00:00",
+    "power:448438": "2027-01-02T06:15:36.285130+00:00",
     "power:448825": "2026-12-31T22:14:24.834364+00:00",
     "power:448924": "2026-12-31T22:14:24.834364+00:00",
     "power:448936": "2027-01-01T02:45:46.875252+00:00",
@@ -438,18 +442,18 @@
     "power:449126": "2027-01-01T10:36:49.033860+00:00",
     "power:449844": "2027-01-01T10:36:49.033860+00:00",
     "power:450167": "2027-01-01T18:32:22.367997+00:00",
-    "power:450266": "2027-01-02T00:12:00.557760+00:00",
+    "power:450266": "2027-01-02T06:15:36.285130+00:00",
     "power:450279": "2027-01-01T18:32:22.367997+00:00",
     "rain:2026-12-29": "2026-12-30T06:16:16.782438+00:00"
   },
   "status": {
     "511 traffic": {
-      "checked": "2027-01-01T16:12:00.557760-08:00",
+      "checked": "2027-01-01T22:15:36.285130-08:00",
       "error": "HTTPError: HTTP Error 406: Not Acceptable",
       "ok": false
     },
     "Local news": {
-      "checked": "2027-01-01T16:12:00.557760-08:00",
+      "checked": "2027-01-01T22:15:36.285130-08:00",
       "feed_errors": [
         "Google News: HTTPError: HTTP Error 503: Service Unavailable"
       ],
@@ -460,19 +464,19 @@
       "ok": true
     },
     "NWS alerts": {
-      "checked": "2027-01-01T16:12:00.557760-08:00",
+      "checked": "2027-01-01T22:15:36.285130-08:00",
       "ok": true
     },
     "NWS forecast": {
-      "checked": "2027-01-01T16:12:00.557760-08:00",
+      "checked": "2027-01-01T22:15:36.285130-08:00",
       "ok": true
     },
     "NWS rain totals": {
-      "checked": "2027-01-01T16:12:00.557760-08:00",
+      "checked": "2027-01-01T22:15:36.285130-08:00",
       "ok": true
     },
     "Power outages": {
-      "checked": "2027-01-01T16:12:00.557760-08:00",
+      "checked": "2027-01-01T22:15:36.285130-08:00",
       "fields": [
         "Cause",
         "County",
@@ -493,7 +497,7 @@
       "ok": true
     },
     "USGS creeks": {
-      "checked": "2027-01-01T16:12:00.557760-08:00",
+      "checked": "2027-01-01T22:15:36.285130-08:00",
       "ok": true
     }
   }

@@ -1,44 +1,37 @@
 {
- "updated": "2027-01-01T16:12:00.557760-08:00",
+ "updated": "2027-01-01T22:15:36.285130-08:00",
  "home": "Morgan Hill",
  "enso": "El Ni\u00f1o Advisory A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
  "rain": {
   "24": 0.0,
-  "72": 1.41
+  "72": 1.1
  },
  "forecast": [
   {
-   "name": "New Year's Day",
-   "short": "Mostly Cloudy",
-   "temp": 53,
+   "name": "Tonight",
+   "short": "Partly Cloudy",
+   "temp": 36,
+   "unit": "F",
+   "rainChance": 11
+  },
+  {
+   "name": "Saturday",
+   "short": "Mostly Sunny",
+   "temp": 55,
    "unit": "F",
    "rainChance": 9
   },
   {
-   "name": "Tonight",
-   "short": "Partly Cloudy then Slight Chance Light Rain",
-   "temp": 36,
-   "unit": "F",
-   "rainChance": 16
-  },
-  {
-   "name": "Saturday",
-   "short": "Slight Chance Light Rain then Mostly Sunny",
-   "temp": 55,
-   "unit": "F",
-   "rainChance": 18
-  },
-  {
    "name": "Saturday Night",
    "short": "Rain",
-   "temp": 39,
+   "temp": 40,
    "unit": "F",
    "rainChance": 100
   },
   {
    "name": "Sunday",
    "short": "Rain",
-   "temp": 55,
+   "temp": 56,
    "unit": "F",
    "rainChance": 100
   },
@@ -47,16 +40,23 @@
    "short": "Chance Light Rain",
    "temp": 40,
    "unit": "F",
-   "rainChance": 35
+   "rainChance": 30
+  },
+  {
+   "name": "Monday",
+   "short": "Chance Light Rain",
+   "temp": 57,
+   "unit": "F",
+   "rainChance": 30
   }
  ],
  "current": [
   {
-   "title": "Power outage near you",
-   "message": "PG&E outage within 5 miles of Morgan Hill, 4 customers affected, cause: Awaiting Investigation.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
+   "title": "Cold Weather Advisory",
+   "message": "Cold Weather Advisory issued January 1 at 10:05PM PST until January 2 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and livestock have adequate food, unfrozen water, and warmth. \u2026",
    "urgent": false,
-   "kind": "power",
-   "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/"
+   "kind": "nws",
+   "link": ""
   },
   {
    "title": "Power outage near you",
@@ -66,18 +66,11 @@
    "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/"
   },
   {
-   "title": "Local news: Heavy rains cause flooding in Morgan Hill",
-   "message": "From Morgan Hill Times. Tap to read.",
+   "title": "Power outage near you",
+   "message": "PG&E outage within 5 miles of Morgan Hill, 4 customers affected, cause: EMERG REPAIRS.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
    "urgent": false,
-   "kind": "news",
-   "link": "https://morganhilltimes.com/heavy-rains-cause-flooding-in-morgan-hill/"
-  },
-  {
-   "title": "Local news: Heavy rains cause flooding in Morgan Hill - Morgan Hill Times",
-   "message": "From Google News. Tap to read.",
-   "urgent": false,
-   "kind": "news",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9icU5zNks0dTNqam9rVGtUVnRyLVA5eVZFNnpOOFZSODVPMjlrMEQ5a2tuVlpIQlVnVlRiaHBWN2VKbFYtQzE3X0tERHZIRm9YeUVWNDRxRHRpd2VkNkRSc1hOYlBpNGswX1pTVlBETEtiaWgzaGhOVHh3?oc=5"
+   "kind": "power",
+   "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/"
   },
   {
    "title": "Local news: Morgan Hill Campgrounds Ordered to Evacuate as Uvas Creek Flooding Turns Life-Threatening - Hoodline",
@@ -90,16 +83,6 @@
  "creeks": [],
  "news": [
   {
-   "title": "Heavy rains cause flooding in Morgan Hill",
-   "link": "https://morganhilltimes.com/heavy-rains-cause-flooding-in-morgan-hill/",
-   "source": "Morgan Hill Times"
-  },
-  {
-   "title": "Heavy rains cause flooding in Morgan Hill - Morgan Hill Times",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9icU5zNks0dTNqam9rVGtUVnRyLVA5eVZFNnpOOFZSODVPMjlrMEQ5a2tuVlpIQlVnVlRiaHBWN2VKbFYtQzE3X0tERHZIRm9YeUVWNDRxRHRpd2VkNkRSc1hOYlBpNGswX1pTVlBETEtiaWgzaGhOVHh3?oc=5",
-   "source": "Google News"
-  },
-  {
    "title": "Morgan Hill Campgrounds Ordered to Evacuate as Uvas Creek Flooding Turns Life-Threatening - Hoodline",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOTdHMTRVdWR3SHdvMW9OY2R2bV9PZ29vVXlaZHRXbnc0RWh2dmVhWld3aFptZWlKYm5jbktDd24xNGFpV2JJTXBZVTZHeFNYaU1ZQk0xV2h5VzVJRGY4MjJWb1g4aUpDbUJzWlRPRTFadVBVbFEtb083X2NOcF93V210MFpKSkpiXzRSOEFjdXlSd0VWNnlsaGgtNHNHcWlDb3lMTHNEclhTbWY2NllUdWdJY0t2Q3djVVNV?oc=5",
    "source": "Google News"
@@ -107,11 +90,18 @@
  ],
  "history": [
   {
+   "time": "2027-01-01T22:15:36.285130-08:00",
+   "title": "Cold Weather Advisory",
+   "message": "Cold Weather Advisory issued January 1 at 10:05PM PST until January 2 at 9:00AM PST by NWS San Francisco CA\n\nNWS says: Ensure portable heaters are working properly and are used correctly to avoid sparking a fire indoors. Do not use generators or grills inside as carbon monoxide poisoning can result. Check with your local, city, or county officials for information on available warming centers. Be sure to dress in layers if outdoors. Make sure that pets and livestock have adequate food, unfrozen water, and warmth. \u2026",
+   "urgent": false,
+   "link": ""
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9icU5zNks0dTNqam9rVGtUVnRyLVA5eVZFNnpOOFZSODVPMjlrMEQ5a2tuVlpIQlVnVlRiaHBWN2VKbFYtQzE3X0tERHZIRm9YeUVWNDRxRHRpd2VkNkRSc1hOYlBpNGswX1pTVlBETEtiaWgzaGhOVHh3?oc=5",
+   "message": "From Google News. Tap to read.",
    "time": "2027-01-01T16:12:00.557760-08:00",
    "title": "Local news: Heavy rains cause flooding in Morgan Hill - Morgan Hill Times",
-   "message": "From Google News. Tap to read.",
-   "urgent": false,
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9icU5zNks0dTNqam9rVGtUVnRyLVA5eVZFNnpOOFZSODVPMjlrMEQ5a2tuVlpIQlVnVlRiaHBWN2VKbFYtQzE3X0tERHZIRm9YeUVWNDRxRHRpd2VkNkRSc1hOYlBpNGswX1pTVlBETEtiaWgzaGhOVHh3?oc=5"
+   "urgent": false
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOTdHMTRVdWR3SHdvMW9OY2R2bV9PZ29vVXlaZHRXbnc0RWh2dmVhWld3aFptZWlKYm5jbktDd24xNGFpV2JJTXBZVTZHeFNYaU1ZQk0xV2h5VzVJRGY4MjJWb1g4aUpDbUJzWlRPRTFadVBVbFEtb083X2NOcF93V210MFpKSkpiXzRSOEFjdXlSd0VWNnlsaGgtNHNHcWlDb3lMTHNEclhTbWY2NllUdWdJY0t2Q3djVVNV?oc=5",
@@ -256,13 +246,6 @@
   {
    "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
    "message": "PG&E outage within 5 miles of Morgan Hill, 32 customers affected, cause: STORM.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
-   "time": "2026-12-30T12:53:45.702809-08:00",
-   "title": "Power outage near you",
-   "urgent": false
-  },
-  {
-   "link": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/",
-   "message": "PG&E outage within 5 miles of Morgan Hill, 1 customers affected, cause: STORM.\n\nWhat to do:\n- Keep the fridge and freezer closed: food stays cold about 4 hours.\n- Unplug electronics to protect them from surges when power returns.\n- Never run a generator or grill indoors.",
    "time": "2026-12-30T12:53:45.702809-08:00",
    "title": "Power outage near you",
    "urgent": false
